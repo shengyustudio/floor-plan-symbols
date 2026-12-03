@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="70" viewBox="0 0 70 70" stroke-linecap="round" stroke-linejoin="round">
+  <!-- washing-machine · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M8 5H62A3 3 0 0 1 65 8V62A3 3 0 0 1 62 65H8A3 3 0 0 1 5 62V8A3 3 0 0 1 8 5Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M5 15H65" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M15 40A20 20 0 1 0 55 40A20 20 0 1 0 15 40Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M22 40A13 13 0 1 0 48 40A13 13 0 1 0 22 40Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+</svg>

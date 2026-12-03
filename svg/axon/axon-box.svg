@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="186" height="212" viewBox="0 0 186 212" stroke-linecap="round" stroke-linejoin="round">
+  <!-- axon-box · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M92.6 206L6 156L6 56L92.6 106Z" stroke="none" fill="#2B1D18" fill-opacity="0.08"/>
+  <path d="M179.2 156L92.6 206L92.6 106L179.2 56Z" stroke="none" fill="#2B1D18" fill-opacity="0.18"/>
+  <path d="M179.2 56L92.6 106L6 56M92.6 206L92.6 106" stroke="#2B1D18" stroke-width="1.5" fill="none"/>
+  <path d="M92.6 6L179.2 56M6 56L92.6 6M179.2 156L92.6 206M179.2 56L179.2 156M92.6 206L6 156L6 56" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+</svg>

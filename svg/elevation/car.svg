@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="158" viewBox="0 0 410 158" stroke-linecap="round" stroke-linejoin="round">
+  <!-- car · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M14 124V90C14 80 18 70 26 62L70 20C73 17 77 16 82 16L236 14C243 14 248 16 252 20L300 58L376 68C390 70 398 80 398 92V122C398 128 395 132 388 132H367A37 37 0 1 0 293 132H112A37 37 0 1 0 38 132H22C17 132 14 129 14 124Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M46 62L78 24L232 21L282 61Z" stroke="#2B1D18" stroke-width="1.2" fill="#2B1D18" fill-opacity="0.12"/>
+  <path d="M168 22V62M96 23L92 62" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M168 62V130M282 62C286 90 286 110 284 128M90 62C86 90 86 110 90 130M26 92C140 89 270 89 396 94" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M140 76H154M252 76H266" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M284 60L294 54L298 64L288 66Z" stroke="#2B1D18" stroke-width="1.2" fill="#2B1D18" fill-opacity="0.3"/>
+  <path d="M380 76L396 82V92L382 88Z" stroke="#2B1D18" stroke-width="1.2" fill="#2B1D18" fill-opacity="0.15"/>
+  <path d="M14 76L22 72V90L14 90Z" stroke="#2B1D18" stroke-width="1.2" fill="#2B1D18" fill-opacity="0.4"/>
+  <path d="M45 124A30 30 0 1 0 105 124A30 30 0 1 0 45 124ZM300 124A30 30 0 1 0 360 124A30 30 0 1 0 300 124Z" stroke="#2B1D18" stroke-width="2.5" fill="#2B1D18" fill-opacity="0.15"/>
+  <path d="M57 124A18 18 0 1 0 93 124A18 18 0 1 0 57 124ZM312 124A18 18 0 1 0 348 124A18 18 0 1 0 312 124Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M70 124A5 5 0 1 0 80 124A5 5 0 1 0 70 124ZM325 124A5 5 0 1 0 335 124A5 5 0 1 0 325 124Z" stroke="#2B1D18" stroke-width="1" fill="#2B1D18" fill-opacity="1"/>
+</svg>

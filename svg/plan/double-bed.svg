@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="210" viewBox="0 0 170 210" stroke-linecap="round" stroke-linejoin="round">
+  <!-- double-bed · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 65H165V205H5Z" stroke="none" fill="#2B1D18" fill-opacity="0.1"/>
+  <path d="M5 5H165V205H5Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M5 11H165" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M23 17H69A8 8 0 0 1 77 25V43A8 8 0 0 1 69 51H23A8 8 0 0 1 15 43V25A8 8 0 0 1 23 17ZM101 17H147A8 8 0 0 1 155 25V43A8 8 0 0 1 147 51H101A8 8 0 0 1 93 43V25A8 8 0 0 1 101 17Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M5 65H165M5 80H165M120 80L165 122" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+</svg>

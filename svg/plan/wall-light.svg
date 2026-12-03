@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30" stroke-linecap="round" stroke-linejoin="round">
+  <!-- wall-light · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M7 4H23" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M15 4V9" stroke="#2B1D18" stroke-width="1.5" fill="none"/>
+  <path d="M7 17A8 8 0 1 0 23 17A8 8 0 1 0 7 17Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M9.34 11.34L20.66 22.66M20.66 11.34L9.34 22.66" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+</svg>

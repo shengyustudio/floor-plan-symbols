@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="460" viewBox="0 0 210 460" stroke-linecap="round" stroke-linejoin="round">
+  <!-- car-top · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M50 5H160A40 40 0 0 1 200 45V415A40 40 0 0 1 160 455H50A40 40 0 0 1 10 415V45A40 40 0 0 1 50 5Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M33 140Q105 118 177 140L165 190H45Z" stroke="#2B1D18" stroke-width="1.5" fill="#2B1D18" fill-opacity="0.1"/>
+  <path d="M45 335H165L175 375Q105 392 35 375Z" stroke="#2B1D18" stroke-width="1.5" fill="#2B1D18" fill-opacity="0.1"/>
+  <path d="M45 190V335M165 190V335" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M2 178H12V194H2ZM198 178H208V194H198Z" stroke="#2B1D18" stroke-width="1.5" fill="none"/>
+  <path d="M30 20Q55 10 70 14M180 20Q155 10 140 14" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+</svg>

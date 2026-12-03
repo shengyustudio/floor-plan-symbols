@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="140" viewBox="0 0 150 140" stroke-linecap="round" stroke-linejoin="round">
+  <!-- desk · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 5H145V70H5Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M50 12H100V17H50Z" stroke="#2B1D18" stroke-width="1" fill="#2B1D18" fill-opacity="1"/>
+  <path d="M55 42H95A2 2 0 0 1 97 44V54A2 2 0 0 1 95 56H55A2 2 0 0 1 53 54V44A2 2 0 0 1 55 42Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M53 100A22 22 0 1 0 97 100A22 22 0 1 0 53 100Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M59 120H91A4 4 0 0 1 95 124V126A4 4 0 0 1 91 130H59A4 4 0 0 1 55 126V124A4 4 0 0 1 59 120Z" stroke="#2B1D18" stroke-width="2" fill="#2B1D18" fill-opacity="1"/>
+  <path d="M50 92V108M100 92V108" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+</svg>

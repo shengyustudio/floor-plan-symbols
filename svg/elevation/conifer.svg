@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="508" viewBox="0 0 260 508" stroke-linecap="round" stroke-linejoin="round">
+  <!-- conifer · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M130 6L185 130L160 126L215 230L185 226L235 340L200 336L254 465Q192 474 130 468Q68 474 6 465L60 336L25 340L75 226L45 230L100 126L75 130Z" stroke="#2B1D18" stroke-width="2.5" fill="#2B1D18" fill-opacity="0.1"/>
+  <path d="M100 126Q130 136 160 126M75 226Q130 240 185 226M60 336Q130 352 200 336" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M124 470V504M136 470V504M100 504H160" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+</svg>

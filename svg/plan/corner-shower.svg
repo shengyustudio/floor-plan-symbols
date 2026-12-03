@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100" stroke-linecap="round" stroke-linejoin="round">
+  <!-- corner-shower · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 5H95V45A50 50 0 0 1 45 95H5Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M10 10H90V45A45 45 0 0 1 45 90H10Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M28 32A4 4 0 1 0 36 32A4 4 0 1 0 28 32Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+</svg>

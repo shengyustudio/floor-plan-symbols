@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="460" viewBox="0 0 110 460" stroke-linecap="round" stroke-linejoin="round">
+  <!-- street-lamp · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M48 455V60M56 455V60" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M40 455H64L60 425H44Z" stroke="#2B1D18" stroke-width="2" fill="#2B1D18" fill-opacity="0.1"/>
+  <path d="M52 60Q52 25 85 25" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M70 25H102L96 38H76Z" stroke="#2B1D18" stroke-width="2" fill="#2B1D18" fill-opacity="0.1"/>
+  <path d="M80 38L86 46L92 38" stroke="#2B1D18" stroke-width="1" fill="#2B1D18" fill-opacity="0.3"/>
+  <path d="M20 455H90" stroke="#2B1D18" stroke-width="2" fill="none"/>
+</svg>

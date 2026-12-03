@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="80" viewBox="0 0 50 80" stroke-linecap="round" stroke-linejoin="round">
+  <!-- toilet · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M8 5H42A3 3 0 0 1 45 8V20A3 3 0 0 1 42 23H8A3 3 0 0 1 5 20V8A3 3 0 0 1 8 5Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M12 23V48A13 24 0 0 0 38 48V23" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M17 50A8 16 0 1 0 33 50A8 16 0 1 0 17 50Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+</svg>

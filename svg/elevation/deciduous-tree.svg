@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="608" viewBox="0 0 460 608" stroke-linecap="round" stroke-linejoin="round">
+  <!-- deciduous-tree · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M223 45C241 1 320 5 316 50C344 21 381 57 360 91C401 77 451 138 418 164C460 163 446 214 401 223C449 245 436 318 387 309C412 337 379 376 348 355C361 397 284 418 258 379C253 420 202 432 198 393C174 427 104 389 115 348C76 376 50 335 85 299C34 307 -4 241 39 222C-1 214 14 166 57 166C20 137 53 68 96 85C74 49 122 29 152 62C144 12 205 -3 223 45Z" stroke="#2B1D18" stroke-width="3" fill="#2B1D18" fill-opacity="0.08"/>
+  <path d="M214 604C220 540 222 470 216 410C206 390 186 368 160 346M246 604C240 540 239 470 244 412C256 392 280 370 306 352" stroke="#2B1D18" stroke-width="3" fill="none"/>
+  <path d="M218 418C214 360 222 300 226 230C228 190 222 150 214 110M242 418C246 380 262 330 290 290C306 268 318 240 322 200M188 370C164 340 134 316 110 260M226 300C200 270 176 240 160 190M262 340C290 320 330 300 360 250M290 290C300 250 290 200 270 150M226 230C250 200 262 160 268 120" stroke="#2B1D18" stroke-width="1.8" fill="none"/>
+  <path d="M180 604H280" stroke="#2B1D18" stroke-width="2" fill="none"/>
+</svg>

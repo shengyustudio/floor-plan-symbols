@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="260" viewBox="0 0 50 260" stroke-linecap="round" stroke-linejoin="round">
+  <!-- window-section · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M10 198H40V255H10ZM10 5H40V20H10ZM10 20H40V45H10Z" stroke="#2B1D18" stroke-width="3" fill="none"/>
+  <path d="M16.7 199L11 204.7M28 199L11 216M39 199.3L11 227.3M39 210.6L11 238.6M39 221.9L11 249.9M39 233.2L18.2 254M39 244.5L29.5 254M16.7 6L11 11.6M28 6L15 19M39 6.3L26.3 19M39 17.5L37.6 19" stroke="#2B1D18" stroke-width="1" fill="none"/>
+  <path d="M27.3 41.1L23.9 38.2L28.3 36.8ZM14.7 35.9L18.1 39.5L13.5 40.5ZM17.6 28.4L16.8 24.3L20.5 26ZM34.3 32.4L30.2 31.2L32.7 28.2Z" stroke="#2B1D18" stroke-width="1" fill="none"/>
+  <path d="M19.9 35.1a0.8 0.8 0 1 0 1.6 0a0.8 0.8 0 1 0 -1.6 0ZM27.5 26.4a0.8 0.8 0 1 0 1.6 0a0.8 0.8 0 1 0 -1.6 0ZM19.1 34.7a0.8 0.8 0 1 0 1.6 0a0.8 0.8 0 1 0 -1.6 0ZM25.2 30a0.8 0.8 0 1 0 1.6 0a0.8 0.8 0 1 0 -1.6 0ZM30.6 38.1a0.8 0.8 0 1 0 1.6 0a0.8 0.8 0 1 0 -1.6 0ZM20.9 41.2a0.8 0.8 0 1 0 1.6 0a0.8 0.8 0 1 0 -1.6 0ZM19.4 33.8a0.8 0.8 0 1 0 1.6 0a0.8 0.8 0 1 0 -1.6 0ZM33.6 23.6a0.8 0.8 0 1 0 1.6 0a0.8 0.8 0 1 0 -1.6 0ZM20.3 37.4a0.8 0.8 0 1 0 1.6 0a0.8 0.8 0 1 0 -1.6 0ZM30.4 25.4a0.8 0.8 0 1 0 1.6 0a0.8 0.8 0 1 0 -1.6 0ZM34.8 26.2a0.8 0.8 0 1 0 1.6 0a0.8 0.8 0 1 0 -1.6 0ZM35.1 36.6a0.8 0.8 0 1 0 1.6 0a0.8 0.8 0 1 0 -1.6 0ZM26.9 27.8a0.8 0.8 0 1 0 1.6 0a0.8 0.8 0 1 0 -1.6 0Z" stroke="none" fill="#2B1D18" fill-opacity="1"/>
+  <path d="M18 45H25V51H18ZM18 189H25V195H18Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M18.8 45.8L24.2 50.2M24.2 45.8L18.8 50.2M18.8 189.8L24.2 194.2M24.2 189.8L18.8 194.2" stroke="#2B1D18" stroke-width="1" fill="none"/>
+  <path d="M20.6 51V189M22.4 51V189" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M18 194L5 197.5V200.5H7V199.7H8.2V200.5H10" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M25 192.5H44V195H25Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M40 195V198" stroke="#2B1D18" stroke-width="1" fill="none"/>
+</svg>

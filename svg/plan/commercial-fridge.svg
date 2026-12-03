@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="80" viewBox="0 0 130 80" stroke-linecap="round" stroke-linejoin="round">
+  <!-- commercial-fridge · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 5H125V70H5Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M5 5L125 70M125 5L5 70" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M5 70H125V75H5Z" stroke="#2B1D18" stroke-width="1.2" fill="#2B1D18" fill-opacity="0.1"/>
+  <path d="M65 70V75" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+</svg>

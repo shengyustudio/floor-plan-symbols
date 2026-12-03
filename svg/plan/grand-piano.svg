@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="240" viewBox="0 0 160 240" stroke-linecap="round" stroke-linejoin="round">
+  <!-- grand-piano · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M53 5H107A3 3 0 0 1 110 8V27A3 3 0 0 1 107 30H53A3 3 0 0 1 50 27V8A3 3 0 0 1 53 5Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M5 40H155V70H5Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M10.8 40V70M16.5 40V70M22.3 40V70M28.1 40V70M33.8 40V70M39.6 40V70M45.4 40V70M51.2 40V70M56.9 40V70M62.7 40V70M68.5 40V70M74.2 40V70M80 40V70M85.8 40V70M91.5 40V70M97.3 40V70M103.1 40V70M108.8 40V70M114.6 40V70M120.4 40V70M126.2 40V70M131.9 40V70M137.7 40V70M143.5 40V70M149.2 40V70" stroke="#2B1D18" stroke-width="0.8" fill="none"/>
+  <path d="M5 70V200C5 222 20 235 45 235C72 235 84 218 94 196C104 174 124 162 142 150C151 144 155 134 155 120V70Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M20 75L60 215M40 75L120 165" stroke="#2B1D18" stroke-width="1" fill="none"/>
+</svg>

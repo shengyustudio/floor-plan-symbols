@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="46" height="74" viewBox="0 0 46 74" stroke-linecap="round" stroke-linejoin="round">
+  <!-- wall-hung-toilet · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M7 3H39V15H7Z" stroke="#2B1D18" stroke-width="1" fill="none" stroke-dasharray="4 3"/>
+  <path d="M5 15H41V24C41 50 33 69 23 69C13 69 5 50 5 24Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M12 44A11 18 0 1 0 34 44A11 18 0 1 0 12 44Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+</svg>

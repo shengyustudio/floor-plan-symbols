@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="100" viewBox="0 0 220 100" stroke-linecap="round" stroke-linejoin="round">
+  <!-- sofa · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M11 5H209A6 6 0 0 1 215 11V89A6 6 0 0 1 209 95H11A6 6 0 0 1 5 89V11A6 6 0 0 1 11 5Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M25 95V25H195V95" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M31 27H77A4 4 0 0 1 81 31V87A4 4 0 0 1 77 91H31A4 4 0 0 1 27 87V31A4 4 0 0 1 31 27ZM87 27H133A4 4 0 0 1 137 31V87A4 4 0 0 1 133 91H87A4 4 0 0 1 83 87V31A4 4 0 0 1 87 27ZM143 27H189A4 4 0 0 1 193 31V87A4 4 0 0 1 189 91H143A4 4 0 0 1 139 87V31A4 4 0 0 1 143 27Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="103" viewBox="0 0 240 103" stroke-linecap="round" stroke-linejoin="round">
+  <!-- bar-counter · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 5H235V60H5Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M5 18H235" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M28 81A17 17 0 1 0 62 81A17 17 0 1 0 28 81ZM78 81A17 17 0 1 0 112 81A17 17 0 1 0 78 81ZM128 81A17 17 0 1 0 162 81A17 17 0 1 0 128 81ZM178 81A17 17 0 1 0 212 81A17 17 0 1 0 178 81Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M34 81A11 11 0 1 0 56 81A11 11 0 1 0 34 81ZM84 81A11 11 0 1 0 106 81A11 11 0 1 0 84 81ZM134 81A11 11 0 1 0 156 81A11 11 0 1 0 134 81ZM184 81A11 11 0 1 0 206 81A11 11 0 1 0 184 81Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+</svg>

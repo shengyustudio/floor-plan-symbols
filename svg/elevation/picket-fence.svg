@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="255" height="120" viewBox="0 0 255 120" stroke-linecap="round" stroke-linejoin="round">
+  <!-- picket-fence · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M10 115V30L15 22L20 30V115M26 115V30L31 22L36 30V115M42 115V30L47 22L52 30V115M58 115V30L63 22L68 30V115M74 115V30L79 22L84 30V115M90 115V30L95 22L100 30V115M106 115V30L111 22L116 30V115M122 115V30L127 22L132 30V115M138 115V30L143 22L148 30V115M154 115V30L159 22L164 30V115M170 115V30L175 22L180 30V115M186 115V30L191 22L196 30V115M202 115V30L207 22L212 30V115M218 115V30L223 22L228 30V115M234 115V30L239 22L244 30V115" stroke="#2B1D18" stroke-width="1.5" fill="none"/>
+  <path d="M4 45H251V52H4ZM4 90H251V97H4Z" stroke="#2B1D18" stroke-width="1.5" fill="#2B1D18" fill-opacity="0.1"/>
+  <path d="M2 115H253" stroke="#2B1D18" stroke-width="2" fill="none"/>
+</svg>

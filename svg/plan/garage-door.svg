@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="60" viewBox="0 0 300 60" stroke-linecap="round" stroke-linejoin="round">
+  <!-- garage-door · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M0 50H20M280 50H300" stroke="#2B1D18" stroke-width="6" fill="none"/>
+  <path d="M20 47H280V52H20Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M20 10H280M20 10V47M280 10V47" stroke="#2B1D18" stroke-width="1.2" fill="none" stroke-dasharray="8 5"/>
+</svg>

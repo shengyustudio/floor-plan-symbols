@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="18" viewBox="0 0 100 18" stroke-linecap="round" stroke-linejoin="round">
+  <!-- coat-hooks · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 5H95V9H5Z" stroke="#2B1D18" stroke-width="1.5" fill="#2B1D18" fill-opacity="1"/>
+  <path d="M15 9V11.5M32.5 9V11.5M50 9V11.5M67.5 9V11.5M85 9V11.5" stroke="#2B1D18" stroke-width="1.5" fill="none"/>
+  <path d="M13.5 11.5A1.5 1.5 0 1 0 16.5 11.5A1.5 1.5 0 1 0 13.5 11.5ZM31 11.5A1.5 1.5 0 1 0 34 11.5A1.5 1.5 0 1 0 31 11.5ZM48.5 11.5A1.5 1.5 0 1 0 51.5 11.5A1.5 1.5 0 1 0 48.5 11.5ZM66 11.5A1.5 1.5 0 1 0 69 11.5A1.5 1.5 0 1 0 66 11.5ZM83.5 11.5A1.5 1.5 0 1 0 86.5 11.5A1.5 1.5 0 1 0 83.5 11.5Z" stroke="#2B1D18" stroke-width="1" fill="#2B1D18" fill-opacity="1"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="65" viewBox="0 0 120 65" stroke-linecap="round" stroke-linejoin="round">
+  <!-- wardrobe · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 5H115V60H5Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M10 32H110" stroke="#2B1D18" stroke-width="1.2" fill="none" stroke-dasharray="4 3"/>
+  <path d="M18 22L24 42M29 22L35 42M40 22L46 42M51 22L57 42M62 22L68 42M73 22L79 42M84 22L90 42M95 22L101 42" stroke="#2B1D18" stroke-width="1" fill="none"/>
+  <path d="M5 52H60M60 56H115" stroke="#2B1D18" stroke-width="2" fill="none"/>
+</svg>

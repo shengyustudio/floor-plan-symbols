@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="185" viewBox="0 0 70 185" stroke-linecap="round" stroke-linejoin="round">
+  <!-- bicycle-plan · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M35 5H35A2.5 2.5 0 0 1 37.5 7.5V70.5A2.5 2.5 0 0 1 35 73H35A2.5 2.5 0 0 1 32.5 70.5V7.5A2.5 2.5 0 0 1 35 5ZM35 112H35A2.5 2.5 0 0 1 37.5 114.5V177.5A2.5 2.5 0 0 1 35 180H35A2.5 2.5 0 0 1 32.5 177.5V114.5A2.5 2.5 0 0 1 35 112Z" stroke="#2B1D18" stroke-width="1.5" fill="none"/>
+  <path d="M35 73V106" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M5 56Q7 50 15 50H55Q63 50 65 56" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M27 100H43" stroke="#2B1D18" stroke-width="1.5" fill="none"/>
+  <path d="M24 95V105M46 95V105" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M35 104Q38.5 104 39.5 110L41 123Q41 130 35 130Q29 130 29 123L30.5 110Q31.5 104 35 104Z" stroke="#2B1D18" stroke-width="1.5" fill="#2B1D18" fill-opacity="1"/>
+</svg>

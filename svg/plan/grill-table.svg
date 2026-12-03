@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="180" viewBox="0 0 140 180" stroke-linecap="round" stroke-linejoin="round">
+  <!-- grill-table · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 50H135V130H5Z" stroke="#2B1D18" stroke-width="2.5" fill="#2B1D18" fill-opacity="0.1"/>
+  <path d="M45 72H95V108H45Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M50 76V104M55 76V104M60 76V104M65 76V104M70 76V104M75 76V104M80 76V104M85 76V104M90 76V104" stroke="#2B1D18" stroke-width="1" fill="none"/>
+  <path d="M20 12H54A4 4 0 0 1 58 16V44A4 4 0 0 1 54 48H20A4 4 0 0 1 16 44V16A4 4 0 0 1 20 12ZM86 12H120A4 4 0 0 1 124 16V44A4 4 0 0 1 120 48H86A4 4 0 0 1 82 44V16A4 4 0 0 1 86 12ZM20 132H54A4 4 0 0 1 58 136V164A4 4 0 0 1 54 168H20A4 4 0 0 1 16 164V136A4 4 0 0 1 20 132ZM86 132H120A4 4 0 0 1 124 136V164A4 4 0 0 1 120 168H86A4 4 0 0 1 82 164V136A4 4 0 0 1 86 132Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M19 5H55A3 3 0 0 1 58 8V8A3 3 0 0 1 55 11H19A3 3 0 0 1 16 8V8A3 3 0 0 1 19 5ZM85 5H121A3 3 0 0 1 124 8V8A3 3 0 0 1 121 11H85A3 3 0 0 1 82 8V8A3 3 0 0 1 85 5ZM19 169H55A3 3 0 0 1 58 172V172A3 3 0 0 1 55 175H19A3 3 0 0 1 16 172V172A3 3 0 0 1 19 169ZM85 169H121A3 3 0 0 1 124 172V172A3 3 0 0 1 121 175H85A3 3 0 0 1 82 172V172A3 3 0 0 1 85 169Z" stroke="#2B1D18" stroke-width="1.5" fill="#2B1D18" fill-opacity="1"/>
+</svg>

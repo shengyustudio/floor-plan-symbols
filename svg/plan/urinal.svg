@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="45" viewBox="0 0 50 45" stroke-linecap="round" stroke-linejoin="round">
+  <!-- urinal · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M7 5H43V15C43 32 36 40 25 40C14 40 7 32 7 15Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M12 11H38V17C38 28 32 34 25 34C18 34 12 28 12 17Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M23.5 27A1.5 1.5 0 1 0 26.5 27A1.5 1.5 0 1 0 23.5 27Z" stroke="#2B1D18" stroke-width="1" fill="#2B1D18" fill-opacity="1"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="110" viewBox="0 0 420 110" stroke-linecap="round" stroke-linejoin="round">
+  <!-- fence-gate · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M9 103H156M264 103H411" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M5 99H13V107H5ZM80 99H88V107H80ZM156 99H164V107H156ZM256 99H264V107H256ZM332 99H340V107H332ZM407 99H415V107H407Z" stroke="#2B1D18" stroke-width="1.5" fill="#2B1D18" fill-opacity="1"/>
+  <path d="M160 99V3" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M160 3A100 100 0 0 1 260 103" stroke="#2B1D18" stroke-width="1.2" fill="none" stroke-dasharray="4 4"/>
+</svg>

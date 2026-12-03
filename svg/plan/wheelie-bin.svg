@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="68" height="84" viewBox="0 0 68 84" stroke-linecap="round" stroke-linejoin="round">
+  <!-- wheelie-bin · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M11 14H57A6 6 0 0 1 63 20V73A6 6 0 0 1 57 79H11A6 6 0 0 1 5 73V20A6 6 0 0 1 11 14Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M14 20H54A3 3 0 0 1 57 23V70A3 3 0 0 1 54 73H14A3 3 0 0 1 11 70V23A3 3 0 0 1 14 20Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M12 14V8A3 3 0 0 1 15 5H53A3 3 0 0 1 56 8V14Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M5 6H9V13H5ZM59 6H63V13H59Z" stroke="#2B1D18" stroke-width="1" fill="#2B1D18" fill-opacity="1"/>
+</svg>

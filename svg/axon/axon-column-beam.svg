@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="298" height="497" viewBox="0 0 298 497" stroke-linecap="round" stroke-linejoin="round">
+  <!-- axon-column-beam · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M32 356L6 341L6 61L32 76ZM265.8 491L239.8 476L239.8 196L265.8 211ZM265.8 211L6 61L6 21L265.8 171Z" stroke="none" fill="#2B1D18" fill-opacity="0.08"/>
+  <path d="M58 341L32 356L32 76L32 76L58 91ZM291.8 476L265.8 491L265.8 211L291.8 196ZM291.8 196L265.8 211L265.8 171L291.8 156Z" stroke="none" fill="#2B1D18" fill-opacity="0.18"/>
+  <path d="M32 76L6 61M32 356L32 76M291.8 196L265.8 211L239.8 196M265.8 491L265.8 211M291.8 156L265.8 171L6 21M265.8 211L265.8 171" stroke="#2B1D18" stroke-width="1.5" fill="none"/>
+  <path d="M58 341L32 356M58 91L58 341M32 356L6 341L6 61M291.8 476L265.8 491M291.8 196L291.8 476M265.8 491L239.8 476L239.8 196M32 6L291.8 156M6 21L32 6M291.8 156L291.8 196M265.8 211L6 61L6 21" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+</svg>

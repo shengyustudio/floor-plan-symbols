@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="60" viewBox="0 0 150 60" stroke-linecap="round" stroke-linejoin="round">
+  <!-- double-vanity · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 5H145V55H5Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M20 32A22 14 0 1 0 64 32A22 14 0 1 0 20 32ZM86 32A22 14 0 1 0 130 32A22 14 0 1 0 86 32Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M40 32A2 2 0 1 0 44 32A2 2 0 1 0 40 32ZM106 32A2 2 0 1 0 110 32A2 2 0 1 0 106 32Z" stroke="#2B1D18" stroke-width="1" fill="#2B1D18" fill-opacity="1"/>
+  <path d="M42 7V14M108 7V14" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+</svg>

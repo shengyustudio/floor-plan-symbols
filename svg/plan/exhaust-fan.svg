@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" stroke-linecap="round" stroke-linejoin="round">
+  <!-- exhaust-fan · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 5H35V35H5Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M8 20A12 12 0 1 0 32 20A12 12 0 1 0 8 20Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M20 20Q23 11 29 14Q25 18 20 20ZM20 20Q29 23 26 29Q22 25 20 20ZM20 20Q17 29 11 26Q15 22 20 20ZM20 20Q11 17 14 11Q18 15 20 20Z" stroke="#2B1D18" stroke-width="1.2" fill="#2B1D18" fill-opacity="0.1"/>
+</svg>

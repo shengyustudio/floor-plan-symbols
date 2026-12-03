@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="140" viewBox="0 0 80 140" stroke-linecap="round" stroke-linejoin="round">
+  <!-- crib · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 5H75V135H5Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M10 10H70V130H10Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M14 5V10M14 130V135M21 5V10M21 130V135M28 5V10M28 130V135M35 5V10M35 130V135M42 5V10M42 130V135M49 5V10M49 130V135M56 5V10M56 130V135M63 5V10M63 130V135M70 5V10M70 130V135M5 16H10M70 16H75M5 24H10M70 24H75M5 32H10M70 32H75M5 40H10M70 40H75M5 48H10M70 48H75M5 56H10M70 56H75M5 64H10M70 64H75M5 72H10M70 72H75M5 80H10M70 80H75M5 88H10M70 88H75M5 96H10M70 96H75M5 104H10M70 104H75M5 112H10M70 112H75M5 120H10M70 120H75M5 128H10M70 128H75" stroke="#2B1D18" stroke-width="1" fill="none"/>
+  <path d="M28 16H52A6 6 0 0 1 58 22V28A6 6 0 0 1 52 34H28A6 6 0 0 1 22 28V22A6 6 0 0 1 28 16Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+</svg>

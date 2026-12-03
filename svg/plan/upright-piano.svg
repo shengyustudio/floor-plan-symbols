@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="105" viewBox="0 0 160 105" stroke-linecap="round" stroke-linejoin="round">
+  <!-- upright-piano · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 5H155V58H5Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M15 45H145V58H15Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M20.91 45V58M26.82 45V58M32.73 45V58M38.64 45V58M44.55 45V58M50.45 45V58M56.36 45V58M62.27 45V58M68.18 45V58M74.09 45V58M80 45V58M85.91 45V58M91.82 45V58M97.73 45V58M103.64 45V58M109.55 45V58M115.45 45V58M121.36 45V58M127.27 45V58M133.18 45V58M139.09 45V58" stroke="#2B1D18" stroke-width="1" fill="none"/>
+  <path d="M48 68H112A3 3 0 0 1 115 71V97A3 3 0 0 1 112 100H48A3 3 0 0 1 45 97V71A3 3 0 0 1 48 68Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+</svg>

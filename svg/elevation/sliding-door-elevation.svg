@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="236" viewBox="0 0 230 236" stroke-linecap="round" stroke-linejoin="round">
+  <!-- sliding-door-elevation · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 232V5H225V232" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M2 232H228" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M12 12H116V226H12ZM114 12H218V226H114Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M20 20H108V218H20ZM122 20H210V218H122Z" stroke="#2B1D18" stroke-width="1" fill="#2B1D18" fill-opacity="0.08"/>
+  <path d="M105 115V135M125 115V135" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M140 150H195M189 145L195 150L189 155" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+</svg>

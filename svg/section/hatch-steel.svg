@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="110" viewBox="0 0 170 110" stroke-linecap="round" stroke-linejoin="round">
+  <!-- hatch-steel · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 5H165V105H5Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M6 24L24 6M6 42L42 6M6 60L60 6M6 78L78 6M6 96L96 6M16 104L114 6M34 104L132 6M52 104L150 6M70 104L164 10M88 104L164 28M106 104L164 46M124 104L164 64M142 104L164 82M160 104L164 100M6 10L10 6M6 28L28 6M6 46L46 6M6 64L64 6M6 82L82 6M6 100L100 6M20 104L118 6M38 104L136 6M56 104L154 6M74 104L164 14M92 104L164 32M110 104L164 50M128 104L164 68M146 104L164 86" stroke="#2B1D18" stroke-width="1" fill="none"/>
+</svg>

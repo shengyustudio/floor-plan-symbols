@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="114" height="226" viewBox="0 0 114 226" stroke-linecap="round" stroke-linejoin="round">
+  <!-- panel-door · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M4 222V4H110V222" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M12 222V12H102V222" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M2 222H112" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M24 24H51V108H24ZM63 24H90V108H63ZM24 122H51V198H24ZM63 122H90V198H63ZM29 29H46V103H29ZM68 29H85V103H68ZM29 127H46V193H29ZM68 127H85V193H68Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M94 115H84" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M91.5 115A2.5 2.5 0 1 0 96.5 115A2.5 2.5 0 1 0 91.5 115ZM93 125A1.5 1.5 0 1 0 96 125A1.5 1.5 0 1 0 93 125Z" stroke="#2B1D18" stroke-width="1" fill="#2B1D18" fill-opacity="1"/>
+</svg>

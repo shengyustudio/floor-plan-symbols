@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="70" viewBox="0 0 190 70" stroke-linecap="round" stroke-linejoin="round">
+  <!-- worktop · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 5H185V65H5Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M65 5V65M125 5V65" stroke="#2B1D18" stroke-width="1.2" fill="none" stroke-dasharray="4 3"/>
+</svg>

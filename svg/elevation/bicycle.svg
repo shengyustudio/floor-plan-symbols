@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="186" height="94" viewBox="0 0 186 94" stroke-linecap="round" stroke-linejoin="round">
+  <!-- bicycle · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M8 56A34 34 0 1 0 76 56A34 34 0 1 0 8 56ZM112 56A34 34 0 1 0 180 56A34 34 0 1 0 112 56Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M12 56A30 30 0 1 0 72 56A30 30 0 1 0 12 56ZM116 56A30 30 0 1 0 176 56A30 30 0 1 0 116 56Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M42 56L88 62L76 20ZM76 20L132 18L136 32L88 62M136 32Q142 44 146 56M76 20L74 11M132 18L130 8" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M124 8H136C142 8 144 14 140 18" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M62 10C70 6 82 7 87 10C81 14 68 14 62 10Z" stroke="#2B1D18" stroke-width="1.5" fill="#2B1D18" fill-opacity="1"/>
+  <path d="M80 62A8 8 0 1 0 96 62A8 8 0 1 0 80 62ZM38 56A4 4 0 1 0 46 56A4 4 0 1 0 38 56ZM88 54L42 52M88 70L42 60" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M88 62L96 76M91 76H101" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M39 56A3 3 0 1 0 45 56A3 3 0 1 0 39 56ZM143 56A3 3 0 1 0 149 56A3 3 0 1 0 143 56Z" stroke="#2B1D18" stroke-width="1" fill="#2B1D18" fill-opacity="1"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="40" viewBox="0 0 200 40" stroke-linecap="round" stroke-linejoin="round">
+  <!-- section-mark · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M25 26H175" stroke="#2B1D18" stroke-width="2" fill="none" stroke-dasharray="16 4 3 4"/>
+  <path d="M7 26A9 9 0 1 0 25 26A9 9 0 1 0 7 26ZM175 26A9 9 0 1 0 193 26A9 9 0 1 0 175 26Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M7 26L16 6L25 26ZM175 26L184 6L193 26Z" stroke="#2B1D18" stroke-width="1" fill="#2B1D18" fill-opacity="1"/>
+</svg>

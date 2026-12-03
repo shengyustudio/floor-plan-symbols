@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="108" viewBox="0 0 208 108" stroke-linecap="round" stroke-linejoin="round">
+  <!-- railing · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M4 4H204V10H4ZM4 10V104M10 10V104M198 10V104M204 10V104M10 92H198M10 97H198" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M20 10V92M30 10V92M40 10V92M50 10V92M60 10V92M70 10V92M80 10V92M90 10V92M100 10V92M110 10V92M120 10V92M130 10V92M140 10V92M150 10V92M160 10V92M170 10V92M180 10V92M190 10V92" stroke="#2B1D18" stroke-width="1.5" fill="none"/>
+  <path d="M2 104H206" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+</svg>

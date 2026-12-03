@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="250" viewBox="0 0 400 250" stroke-linecap="round" stroke-linejoin="round">
+  <!-- contour-lines · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 40C70 22 110 56.8 175 43S300 18.4 395 34M5 85C70 63 110 108.2 175 90S300 58.6 395 75M5 170C70 140 110 204 175 178S300 134 395 154M5 215C70 183 110 252.2 175 224S300 176.6 395 197" stroke="#2B1D18" stroke-width="1" fill="none"/>
+  <path d="M5 127C70 101 110 155.6 175 133.5S300 95.8 395 114" stroke="#2B1D18" stroke-width="2" fill="none"/>
+</svg>

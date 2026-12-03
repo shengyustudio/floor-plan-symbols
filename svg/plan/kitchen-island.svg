@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="145" viewBox="0 0 210 145" stroke-linecap="round" stroke-linejoin="round">
+  <!-- kitchen-island · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 5H205V95H5Z" stroke="#2B1D18" stroke-width="2.5" fill="#2B1D18" fill-opacity="0.1"/>
+  <path d="M5 75H205" stroke="#2B1D18" stroke-width="1.2" fill="none" stroke-dasharray="4 4"/>
+  <path d="M39 122A16 16 0 1 0 71 122A16 16 0 1 0 39 122ZM89 122A16 16 0 1 0 121 122A16 16 0 1 0 89 122ZM139 122A16 16 0 1 0 171 122A16 16 0 1 0 139 122Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M45 122A10 10 0 1 0 65 122A10 10 0 1 0 45 122ZM95 122A10 10 0 1 0 115 122A10 10 0 1 0 95 122ZM145 122A10 10 0 1 0 165 122A10 10 0 1 0 145 122Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+</svg>

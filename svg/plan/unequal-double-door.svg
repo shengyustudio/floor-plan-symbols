@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="175" height="110" viewBox="0 0 175 110" stroke-linecap="round" stroke-linejoin="round">
+  <!-- unequal-double-door · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M0 100H20M155 100H175" stroke="#2B1D18" stroke-width="6" fill="none"/>
+  <path d="M20 100V10M155 100V55" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M20 10A90 90 0 0 1 110 100M155 55A45 45 0 0 0 110 100" stroke="#2B1D18" stroke-width="1.2" fill="none" stroke-dasharray="4 4"/>
+</svg>

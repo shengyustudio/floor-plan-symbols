@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="150" viewBox="0 0 300 150" stroke-linecap="round" stroke-linejoin="round">
+  <!-- pitched-roof · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 115L150 15L295 115" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M18 118L150 27L282 118" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M28 118L150 34L272 118" stroke="#2B1D18" stroke-width="1.5" fill="none" stroke-dasharray="3 3"/>
+  <path d="M18 118H282" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M18 118H38V138H18ZM262 118H282V138H262Z" stroke="#2B1D18" stroke-width="2" fill="#2B1D18" fill-opacity="0.2"/>
+  <path d="M15 108l9 -5M28.6 100.4l9 -5M42.2 92.8l9 -5M55.8 85.2l9 -5M69.4 77.6l9 -5M83 70l9 -5M96.6 62.4l9 -5M110.2 54.8l9 -5M123.8 47.2l9 -5M137.4 39.6l9 -5" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M60 118L150 56L240 118" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M100 90H200" stroke="#2B1D18" stroke-width="2" fill="none"/>
+</svg>

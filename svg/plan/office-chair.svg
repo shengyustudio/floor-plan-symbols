@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75" height="75" viewBox="0 0 75 75" stroke-linecap="round" stroke-linejoin="round">
+  <!-- office-chair · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M37.5 45L37.5 70M33.7 42.24L9.92 49.96M35.15 37.76L20.45 17.54M39.85 37.76L54.55 17.54M41.3 42.24L65.08 49.96" stroke="#2B1D18" stroke-width="1" fill="none" stroke-dasharray="3 3"/>
+  <path d="M35.5 72A2 2 0 1 0 39.5 72A2 2 0 1 0 35.5 72ZM6.02 50.58A2 2 0 1 0 10.02 50.58A2 2 0 1 0 6.02 50.58ZM17.28 15.92A2 2 0 1 0 21.28 15.92A2 2 0 1 0 17.28 15.92ZM53.72 15.92A2 2 0 1 0 57.72 15.92A2 2 0 1 0 53.72 15.92ZM64.98 50.58A2 2 0 1 0 68.98 50.58A2 2 0 1 0 64.98 50.58Z" stroke="#2B1D18" stroke-width="1" fill="none"/>
+  <path d="M25.5 23H49.5A8 8 0 0 1 57.5 31V53A8 8 0 0 1 49.5 61H25.5A8 8 0 0 1 17.5 53V31A8 8 0 0 1 25.5 23Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M14 25Q37.5 7 61 25L57.5 29Q37.5 14 17.5 29Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M12 34H13A2 2 0 0 1 15 36V54A2 2 0 0 1 13 56H12A2 2 0 0 1 10 54V36A2 2 0 0 1 12 34ZM62 34H63A2 2 0 0 1 65 36V54A2 2 0 0 1 63 56H62A2 2 0 0 1 60 54V36A2 2 0 0 1 62 34Z" stroke="#2B1D18" stroke-width="1.5" fill="none"/>
+</svg>

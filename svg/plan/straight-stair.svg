@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="320" viewBox="0 0 110 320" stroke-linecap="round" stroke-linejoin="round">
+  <!-- straight-stair · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 6H105V314H5Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M5 34H105M5 62H105M5 90H105M5 118H105M5 146H105M5 174H105M5 202H105M5 230H105M5 258H105M5 286H105" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M5 165L44 146L49 132L61 160L66 146L105 127" stroke="#2B1D18" stroke-width="1.5" fill="none"/>
+  <path d="M55 300V26" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M55 14L50 26H60Z" stroke="#2B1D18" stroke-width="1.2" fill="#2B1D18" fill-opacity="1"/>
+  <path d="M51 300A4 4 0 1 0 59 300A4 4 0 1 0 51 300Z" stroke="#2B1D18" stroke-width="1.2" fill="#2B1D18" fill-opacity="1"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="176" viewBox="0 0 110 176" stroke-linecap="round" stroke-linejoin="round">
+  <!-- double-hung-window · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M8 8H102V162H8Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M16 16H94V86H16ZM16 82H94V154H16Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M22 22H88V80H22ZM22 88H88V148H22Z" stroke="#2B1D18" stroke-width="1" fill="#2B1D18" fill-opacity="0.08"/>
+  <path d="M55 22V80M22 51H88M55 88V148M22 118H88" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M2 166H108L104 162H6Z" stroke="#2B1D18" stroke-width="1.5" fill="none"/>
+</svg>

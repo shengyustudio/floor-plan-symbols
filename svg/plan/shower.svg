@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100" stroke-linecap="round" stroke-linejoin="round">
+  <!-- shower · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 5H95V95H5Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M10 10H90V90H10Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M10 10L47 47M90 10L53 47M10 90L47 53M90 90L53 53" stroke="#2B1D18" stroke-width="1" fill="none"/>
+  <path d="M46 50A4 4 0 1 0 54 50A4 4 0 1 0 46 50Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+</svg>

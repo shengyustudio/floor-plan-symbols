@@ -1,0 +1,2486 @@
+[
+  {
+    "slug": "single-door",
+    "category": "plan",
+    "name": "Single swing door",
+    "description": "Single hinged door in a wall with a 90 cm leaf and dashed swing arc.",
+    "tags": [
+      "door"
+    ],
+    "width": 120,
+    "height": 110,
+    "file": "svg/plan/single-door.svg",
+    "page": "https://getjotjam.com/library/plan#single-door"
+  },
+  {
+    "slug": "double-door",
+    "category": "plan",
+    "name": "Double swing door",
+    "description": "Pair of hinged door leaves, 2 × 80 cm, opening 160 cm, with two swing arcs.",
+    "tags": [
+      "door"
+    ],
+    "width": 200,
+    "height": 100,
+    "file": "svg/plan/double-door.svg",
+    "page": "https://getjotjam.com/library/plan#double-door"
+  },
+  {
+    "slug": "unequal-double-door",
+    "category": "plan",
+    "name": "Unequal double door",
+    "description": "Double door with a 90 cm leaf and a 45 cm leaf, 135 cm opening, with both swing arcs.",
+    "tags": [
+      "door"
+    ],
+    "width": 175,
+    "height": 110,
+    "file": "svg/plan/unequal-double-door.svg",
+    "page": "https://getjotjam.com/library/plan#unequal-double-door"
+  },
+  {
+    "slug": "sliding-door",
+    "category": "plan",
+    "name": "Sliding door",
+    "description": "Two-panel sliding door in a 160 cm wall opening, leaves overlapping, with slide direction arrow.",
+    "tags": [
+      "door"
+    ],
+    "width": 200,
+    "height": 40,
+    "file": "svg/plan/sliding-door.svg",
+    "page": "https://getjotjam.com/library/plan#sliding-door"
+  },
+  {
+    "slug": "window",
+    "category": "plan",
+    "name": "Window",
+    "description": "Window in a wall, 110 cm opening, shown with outer sill, glass line and inner sill.",
+    "tags": [
+      "window",
+      "wall"
+    ],
+    "width": 140,
+    "height": 30,
+    "file": "svg/plan/window.svg",
+    "page": "https://getjotjam.com/library/plan#window"
+  },
+  {
+    "slug": "straight-stair",
+    "category": "plan",
+    "name": "Straight stair",
+    "description": "Straight flight stair, 100 cm wide with 11 treads, walking line with arrow and break line.",
+    "tags": [
+      "stair"
+    ],
+    "width": 110,
+    "height": 320,
+    "file": "svg/plan/straight-stair.svg",
+    "page": "https://getjotjam.com/library/plan#straight-stair"
+  },
+  {
+    "slug": "double-bed",
+    "category": "plan",
+    "name": "Double bed",
+    "description": "Double bed 160 × 200 cm with headboard, two pillows and folded-back sheet.",
+    "tags": [
+      "bed",
+      "furniture"
+    ],
+    "width": 170,
+    "height": 210,
+    "file": "svg/plan/double-bed.svg",
+    "page": "https://getjotjam.com/library/plan#double-bed"
+  },
+  {
+    "slug": "sofa",
+    "category": "plan",
+    "name": "Three-seat sofa",
+    "description": "Three-seat sofa about 210 × 90 cm with back, two arms and three seat cushions.",
+    "tags": [
+      "seating",
+      "furniture"
+    ],
+    "width": 220,
+    "height": 100,
+    "file": "svg/plan/sofa.svg",
+    "page": "https://getjotjam.com/library/plan#sofa"
+  },
+  {
+    "slug": "dining-table",
+    "category": "plan",
+    "name": "Dining table for four",
+    "description": "Square dining table 90 × 90 cm with four chairs, one on each side.",
+    "tags": [
+      "table",
+      "seating",
+      "furniture"
+    ],
+    "width": 190,
+    "height": 190,
+    "file": "svg/plan/dining-table.svg",
+    "page": "https://getjotjam.com/library/plan#dining-table"
+  },
+  {
+    "slug": "toilet",
+    "category": "plan",
+    "name": "Toilet (WC)",
+    "description": "Floor-standing toilet with cistern and bowl, about 40 × 70 cm.",
+    "tags": [
+      "bathroom"
+    ],
+    "width": 50,
+    "height": 80,
+    "file": "svg/plan/toilet.svg",
+    "page": "https://getjotjam.com/library/plan#toilet"
+  },
+  {
+    "slug": "bathtub",
+    "category": "plan",
+    "name": "Bathtub",
+    "description": "Built-in bathtub 170 × 75 cm with rounded inner tub and drain.",
+    "tags": [
+      "bathroom"
+    ],
+    "width": 180,
+    "height": 85,
+    "file": "svg/plan/bathtub.svg",
+    "page": "https://getjotjam.com/library/plan#bathtub"
+  },
+  {
+    "slug": "kitchen-counter",
+    "category": "plan",
+    "name": "Kitchen counter",
+    "description": "Kitchen counter run 240 × 60 cm with sink bowl, drainer and four-ring hob.",
+    "tags": [
+      "kitchen",
+      "furniture"
+    ],
+    "width": 250,
+    "height": 70,
+    "file": "svg/plan/kitchen-counter.svg",
+    "page": "https://getjotjam.com/library/plan#kitchen-counter"
+  },
+  {
+    "slug": "plan-tree",
+    "category": "plan",
+    "name": "Tree (plan)",
+    "description": "Tree seen from above, about 2.5 m canopy, with loose crown outline, branch strokes and trunk.",
+    "tags": [
+      "plant"
+    ],
+    "width": 260,
+    "height": 260,
+    "file": "svg/plan/plan-tree.svg",
+    "page": "https://getjotjam.com/library/plan#plan-tree"
+  },
+  {
+    "slug": "north-arrow",
+    "category": "plan",
+    "name": "North arrow",
+    "description": "North arrow: circle with half-filled arrow and N mark, to show plan orientation.",
+    "tags": [
+      "annotation"
+    ],
+    "width": 90,
+    "height": 130,
+    "file": "svg/plan/north-arrow.svg",
+    "page": "https://getjotjam.com/library/plan#north-arrow"
+  },
+  {
+    "slug": "scale-bar",
+    "category": "plan",
+    "name": "Scale bar",
+    "description": "Graphic scale bar 0–1–2–5 m, 5 m long at real size, with alternating filled blocks and tick marks.",
+    "tags": [
+      "annotation"
+    ],
+    "width": 510,
+    "height": 26,
+    "file": "svg/plan/scale-bar.svg",
+    "page": "https://getjotjam.com/library/plan#scale-bar"
+  },
+  {
+    "slug": "pocket-door",
+    "category": "plan",
+    "name": "Pocket door",
+    "description": "Sliding door that disappears into a pocket inside the wall, 90 cm opening, closed position dashed.",
+    "tags": [
+      "door"
+    ],
+    "width": 200,
+    "height": 30,
+    "file": "svg/plan/pocket-door.svg",
+    "page": "https://getjotjam.com/library/plan#pocket-door"
+  },
+  {
+    "slug": "bifold-door",
+    "category": "plan",
+    "name": "Bifold door",
+    "description": "Folding door with two hinged panels on each side, 90 cm opening, panels folded half open.",
+    "tags": [
+      "door"
+    ],
+    "width": 120,
+    "height": 60,
+    "file": "svg/plan/bifold-door.svg",
+    "page": "https://getjotjam.com/library/plan#bifold-door"
+  },
+  {
+    "slug": "garage-door",
+    "category": "plan",
+    "name": "Garage door",
+    "description": "Sectional overhead garage door in a 260 cm opening; the dashed lines show the door raised under the ceiling.",
+    "tags": [
+      "door",
+      "vehicle"
+    ],
+    "width": 300,
+    "height": 60,
+    "file": "svg/plan/garage-door.svg",
+    "page": "https://getjotjam.com/library/plan#garage-door"
+  },
+  {
+    "slug": "wall-opening",
+    "category": "plan",
+    "name": "Wall opening",
+    "description": "Doorless opening or archway, 110 cm wide; dashed lines show the wall above the opening.",
+    "tags": [
+      "wall",
+      "door"
+    ],
+    "width": 140,
+    "height": 30,
+    "file": "svg/plan/wall-opening.svg",
+    "page": "https://getjotjam.com/library/plan#wall-opening"
+  },
+  {
+    "slug": "l-stair",
+    "category": "plan",
+    "name": "L-shaped stair",
+    "description": "Quarter-turn stair with two 100 cm wide flights and a square landing; arrow points up.",
+    "tags": [
+      "stair"
+    ],
+    "width": 220,
+    "height": 220,
+    "file": "svg/plan/l-stair.svg",
+    "page": "https://getjotjam.com/library/plan#l-stair"
+  },
+  {
+    "slug": "u-stair",
+    "category": "plan",
+    "name": "U-shaped stair",
+    "description": "Half-turn stair with two 100 cm flights side by side and a full-width landing between them.",
+    "tags": [
+      "stair"
+    ],
+    "width": 230,
+    "height": 290,
+    "file": "svg/plan/u-stair.svg",
+    "page": "https://getjotjam.com/library/plan#u-stair"
+  },
+  {
+    "slug": "spiral-stair",
+    "category": "plan",
+    "name": "Spiral stair",
+    "description": "Spiral stair 176 cm in diameter around a central post, 12 treads per turn; arrow points up.",
+    "tags": [
+      "stair"
+    ],
+    "width": 190,
+    "height": 190,
+    "file": "svg/plan/spiral-stair.svg",
+    "page": "https://getjotjam.com/library/plan#spiral-stair"
+  },
+  {
+    "slug": "single-bed",
+    "category": "plan",
+    "name": "Single bed",
+    "description": "Single bed 90 × 200 cm with pillow and folded-back blanket; headboard at the top.",
+    "tags": [
+      "bed",
+      "furniture"
+    ],
+    "width": 100,
+    "height": 210,
+    "file": "svg/plan/single-bed.svg",
+    "page": "https://getjotjam.com/library/plan#single-bed"
+  },
+  {
+    "slug": "crib",
+    "category": "plan",
+    "name": "Baby crib",
+    "description": "Baby cot 60 × 120 cm mattress inside a slatted frame.",
+    "tags": [
+      "bed",
+      "furniture"
+    ],
+    "width": 80,
+    "height": 140,
+    "file": "svg/plan/crib.svg",
+    "page": "https://getjotjam.com/library/plan#crib"
+  },
+  {
+    "slug": "wardrobe",
+    "category": "plan",
+    "name": "Wardrobe",
+    "description": "Wardrobe 110 × 55 cm with hanging rail, hangers and two sliding doors at the front.",
+    "tags": [
+      "furniture"
+    ],
+    "width": 120,
+    "height": 65,
+    "file": "svg/plan/wardrobe.svg",
+    "page": "https://getjotjam.com/library/plan#wardrobe"
+  },
+  {
+    "slug": "nightstand",
+    "category": "plan",
+    "name": "Nightstand",
+    "description": "Bedside table 40 × 35 cm with a lamp on top.",
+    "tags": [
+      "furniture",
+      "table"
+    ],
+    "width": 50,
+    "height": 45,
+    "file": "svg/plan/nightstand.svg",
+    "page": "https://getjotjam.com/library/plan#nightstand"
+  },
+  {
+    "slug": "dresser",
+    "category": "plan",
+    "name": "Chest of drawers",
+    "description": "Dresser 100 × 45 cm; the line near the front marks the drawer fronts.",
+    "tags": [
+      "furniture"
+    ],
+    "width": 110,
+    "height": 55,
+    "file": "svg/plan/dresser.svg",
+    "page": "https://getjotjam.com/library/plan#dresser"
+  },
+  {
+    "slug": "armchair",
+    "category": "plan",
+    "name": "Armchair",
+    "description": "Upholstered armchair 85 × 85 cm with back, arms and seat cushion; back at the top.",
+    "tags": [
+      "seating",
+      "furniture"
+    ],
+    "width": 95,
+    "height": 95,
+    "file": "svg/plan/armchair.svg",
+    "page": "https://getjotjam.com/library/plan#armchair"
+  },
+  {
+    "slug": "loveseat",
+    "category": "plan",
+    "name": "Two-seat sofa",
+    "description": "Loveseat 150 × 90 cm with two seat cushions; back at the top.",
+    "tags": [
+      "seating",
+      "furniture"
+    ],
+    "width": 160,
+    "height": 100,
+    "file": "svg/plan/loveseat.svg",
+    "page": "https://getjotjam.com/library/plan#loveseat"
+  },
+  {
+    "slug": "sectional-sofa",
+    "category": "plan",
+    "name": "Corner sofa",
+    "description": "L-shaped sectional sofa 280 × 200 cm with a chaise on the right; back along the top.",
+    "tags": [
+      "seating",
+      "furniture"
+    ],
+    "width": 290,
+    "height": 210,
+    "file": "svg/plan/sectional-sofa.svg",
+    "page": "https://getjotjam.com/library/plan#sectional-sofa"
+  },
+  {
+    "slug": "coffee-table",
+    "category": "plan",
+    "name": "Coffee table",
+    "description": "Low table 120 × 60 cm for the living room.",
+    "tags": [
+      "table",
+      "furniture"
+    ],
+    "width": 130,
+    "height": 70,
+    "file": "svg/plan/coffee-table.svg",
+    "page": "https://getjotjam.com/library/plan#coffee-table"
+  },
+  {
+    "slug": "tv-unit",
+    "category": "plan",
+    "name": "TV unit",
+    "description": "Low media cabinet 180 × 35 cm with a flat-screen TV on its stand.",
+    "tags": [
+      "furniture"
+    ],
+    "width": 190,
+    "height": 45,
+    "file": "svg/plan/tv-unit.svg",
+    "page": "https://getjotjam.com/library/plan#tv-unit"
+  },
+  {
+    "slug": "bookshelf",
+    "category": "plan",
+    "name": "Bookshelf",
+    "description": "Bookcase 100 × 30 cm; the diagonal is the usual plan sign for shelving.",
+    "tags": [
+      "furniture"
+    ],
+    "width": 110,
+    "height": 40,
+    "file": "svg/plan/bookshelf.svg",
+    "page": "https://getjotjam.com/library/plan#bookshelf"
+  },
+  {
+    "slug": "grand-piano",
+    "category": "plan",
+    "name": "Grand piano",
+    "description": "Grand piano about 150 × 195 cm with keyboard and bench; keyboard at the top.",
+    "tags": [
+      "furniture"
+    ],
+    "width": 160,
+    "height": 240,
+    "file": "svg/plan/grand-piano.svg",
+    "page": "https://getjotjam.com/library/plan#grand-piano"
+  },
+  {
+    "slug": "round-dining-table",
+    "category": "plan",
+    "name": "Round dining table",
+    "description": "Round table 96 cm across with four chairs.",
+    "tags": [
+      "table",
+      "seating",
+      "furniture"
+    ],
+    "width": 190,
+    "height": 190,
+    "file": "svg/plan/round-dining-table.svg",
+    "page": "https://getjotjam.com/library/plan#round-dining-table"
+  },
+  {
+    "slug": "dining-table-6",
+    "category": "plan",
+    "name": "Dining table for six",
+    "description": "Rectangular table 160 × 90 cm with six chairs: two on each long side and one at each end.",
+    "tags": [
+      "table",
+      "seating",
+      "furniture"
+    ],
+    "width": 260,
+    "height": 190,
+    "file": "svg/plan/dining-table-6.svg",
+    "page": "https://getjotjam.com/library/plan#dining-table-6"
+  },
+  {
+    "slug": "desk",
+    "category": "plan",
+    "name": "Desk with office chair",
+    "description": "Desk 140 × 65 cm with monitor and keyboard, and a swivel office chair.",
+    "tags": [
+      "table",
+      "seating",
+      "furniture"
+    ],
+    "width": 150,
+    "height": 140,
+    "file": "svg/plan/desk.svg",
+    "page": "https://getjotjam.com/library/plan#desk"
+  },
+  {
+    "slug": "kitchen-sink",
+    "category": "plan",
+    "name": "Kitchen sink",
+    "description": "Double-bowl kitchen sink in a 110 × 55 cm base unit, tap at the back.",
+    "tags": [
+      "kitchen"
+    ],
+    "width": 120,
+    "height": 65,
+    "file": "svg/plan/kitchen-sink.svg",
+    "page": "https://getjotjam.com/library/plan#kitchen-sink"
+  },
+  {
+    "slug": "cooktop",
+    "category": "plan",
+    "name": "Cooktop",
+    "description": "Four-burner hob in a 60 cm base unit.",
+    "tags": [
+      "kitchen"
+    ],
+    "width": 70,
+    "height": 65,
+    "file": "svg/plan/cooktop.svg",
+    "page": "https://getjotjam.com/library/plan#cooktop"
+  },
+  {
+    "slug": "fridge",
+    "category": "plan",
+    "name": "Refrigerator",
+    "description": "Fridge 65 cm wide with its door open at the front and the swing shown dashed.",
+    "tags": [
+      "kitchen"
+    ],
+    "width": 75,
+    "height": 140,
+    "file": "svg/plan/fridge.svg",
+    "page": "https://getjotjam.com/library/plan#fridge"
+  },
+  {
+    "slug": "kitchen-island",
+    "category": "plan",
+    "name": "Kitchen island",
+    "description": "Island 200 × 90 cm with a breakfast-bar overhang (dashed) and three bar stools.",
+    "tags": [
+      "kitchen",
+      "seating",
+      "furniture"
+    ],
+    "width": 210,
+    "height": 145,
+    "file": "svg/plan/kitchen-island.svg",
+    "page": "https://getjotjam.com/library/plan#kitchen-island"
+  },
+  {
+    "slug": "washing-machine",
+    "category": "plan",
+    "name": "Washing machine",
+    "description": "Front-loading washer 60 × 60 cm; the door is on the front edge.",
+    "tags": [
+      "kitchen",
+      "bathroom"
+    ],
+    "width": 70,
+    "height": 70,
+    "file": "svg/plan/washing-machine.svg",
+    "page": "https://getjotjam.com/library/plan#washing-machine"
+  },
+  {
+    "slug": "washbasin",
+    "category": "plan",
+    "name": "Washbasin",
+    "description": "Wall-hung basin 55 × 45 cm with tap and drain.",
+    "tags": [
+      "bathroom"
+    ],
+    "width": 65,
+    "height": 55,
+    "file": "svg/plan/washbasin.svg",
+    "page": "https://getjotjam.com/library/plan#washbasin"
+  },
+  {
+    "slug": "double-vanity",
+    "category": "plan",
+    "name": "Double vanity",
+    "description": "Vanity unit 140 × 50 cm with two basins.",
+    "tags": [
+      "bathroom",
+      "furniture"
+    ],
+    "width": 150,
+    "height": 60,
+    "file": "svg/plan/double-vanity.svg",
+    "page": "https://getjotjam.com/library/plan#double-vanity"
+  },
+  {
+    "slug": "shower",
+    "category": "plan",
+    "name": "Shower tray",
+    "description": "Square shower tray 90 × 90 cm with the drain in the middle.",
+    "tags": [
+      "bathroom"
+    ],
+    "width": 100,
+    "height": 100,
+    "file": "svg/plan/shower.svg",
+    "page": "https://getjotjam.com/library/plan#shower"
+  },
+  {
+    "slug": "corner-shower",
+    "category": "plan",
+    "name": "Quadrant shower",
+    "description": "Corner shower tray 90 × 90 cm with a curved front.",
+    "tags": [
+      "bathroom"
+    ],
+    "width": 100,
+    "height": 100,
+    "file": "svg/plan/corner-shower.svg",
+    "page": "https://getjotjam.com/library/plan#corner-shower"
+  },
+  {
+    "slug": "column-square",
+    "category": "plan",
+    "name": "Square column",
+    "description": "Structural column 35 × 35 cm, shown solid because it is cut.",
+    "tags": [
+      "structure"
+    ],
+    "width": 45,
+    "height": 45,
+    "file": "svg/plan/column-square.svg",
+    "page": "https://getjotjam.com/library/plan#column-square"
+  },
+  {
+    "slug": "column-round",
+    "category": "plan",
+    "name": "Round column",
+    "description": "Circular column 35 cm in diameter, shown solid because it is cut.",
+    "tags": [
+      "structure"
+    ],
+    "width": 45,
+    "height": 45,
+    "file": "svg/plan/column-round.svg",
+    "page": "https://getjotjam.com/library/plan#column-round"
+  },
+  {
+    "slug": "elevator",
+    "category": "plan",
+    "name": "Elevator",
+    "description": "Lift shaft 180 × 190 cm with the car (crossed) and sliding doors at the front.",
+    "tags": [
+      "structure"
+    ],
+    "width": 190,
+    "height": 200,
+    "file": "svg/plan/elevator.svg",
+    "page": "https://getjotjam.com/library/plan#elevator"
+  },
+  {
+    "slug": "fireplace",
+    "category": "plan",
+    "name": "Fireplace",
+    "description": "Chimney breast 120 cm wide with the firebox and a hearth in front (dashed).",
+    "tags": [
+      "structure",
+      "furniture"
+    ],
+    "width": 170,
+    "height": 70,
+    "file": "svg/plan/fireplace.svg",
+    "page": "https://getjotjam.com/library/plan#fireplace"
+  },
+  {
+    "slug": "car-top",
+    "category": "plan",
+    "name": "Car (top view)",
+    "description": "Car seen from above, about 185 × 450 cm, front at the top.",
+    "tags": [
+      "vehicle"
+    ],
+    "width": 210,
+    "height": 460,
+    "file": "svg/plan/car-top.svg",
+    "page": "https://getjotjam.com/library/plan#car-top"
+  },
+  {
+    "slug": "potted-plant",
+    "category": "plan",
+    "name": "Potted plant",
+    "description": "Indoor plant in a pot, about 55 cm across the leaves.",
+    "tags": [
+      "plant"
+    ],
+    "width": 60,
+    "height": 60,
+    "file": "svg/plan/potted-plant.svg",
+    "page": "https://getjotjam.com/library/plan#potted-plant"
+  },
+  {
+    "slug": "shrub-plan",
+    "category": "plan",
+    "name": "Shrubs (plan)",
+    "description": "Group of three shrubs seen from above, about 145 × 110 cm.",
+    "tags": [
+      "plant"
+    ],
+    "width": 150,
+    "height": 115,
+    "file": "svg/plan/shrub-plan.svg",
+    "page": "https://getjotjam.com/library/plan#shrub-plan"
+  },
+  {
+    "slug": "duplex-outlet",
+    "category": "plan",
+    "name": "Duplex outlet (US)",
+    "description": "US-style wall receptacle: a circle with two parallel lines, drawn about 16 cm across at the wall. Symbols vary by country; add a legend.",
+    "tags": [
+      "electrical"
+    ],
+    "width": 30,
+    "height": 34,
+    "file": "svg/plan/duplex-outlet.svg",
+    "page": "https://getjotjam.com/library/plan#duplex-outlet"
+  },
+  {
+    "slug": "socket-outlet",
+    "category": "plan",
+    "name": "Socket outlet (IEC)",
+    "description": "European-style wall socket in the IEC 60617 manner: a half circle with a bar and a line to the wall. Symbols vary by country; add a legend.",
+    "tags": [
+      "electrical"
+    ],
+    "width": 30,
+    "height": 28,
+    "file": "svg/plan/socket-outlet.svg",
+    "page": "https://getjotjam.com/library/plan#socket-outlet"
+  },
+  {
+    "slug": "light-switch-us",
+    "category": "plan",
+    "name": "Light switch (US)",
+    "description": "US-style single-pole switch, the letter S drawn next to the wall. S3 marks a three-way switch. Symbols vary; add a legend.",
+    "tags": [
+      "electrical"
+    ],
+    "width": 20,
+    "height": 26,
+    "file": "svg/plan/light-switch-us.svg",
+    "page": "https://getjotjam.com/library/plan#light-switch-us"
+  },
+  {
+    "slug": "light-switch",
+    "category": "plan",
+    "name": "Light switch (IEC)",
+    "description": "One-way switch in the IEC 60617 style used in Europe: a small circle with an angled arm and one tick. Symbols vary; add a legend.",
+    "tags": [
+      "electrical"
+    ],
+    "width": 30,
+    "height": 28,
+    "file": "svg/plan/light-switch.svg",
+    "page": "https://getjotjam.com/library/plan#light-switch"
+  },
+  {
+    "slug": "two-way-switch",
+    "category": "plan",
+    "name": "Two-way switch (IEC)",
+    "description": "IEC-style two-way switch, the kind called a three-way switch in the US: a circle with an arm and tick on each side.",
+    "tags": [
+      "electrical"
+    ],
+    "width": 34,
+    "height": 34,
+    "file": "svg/plan/two-way-switch.svg",
+    "page": "https://getjotjam.com/library/plan#two-way-switch"
+  },
+  {
+    "slug": "ceiling-light",
+    "category": "plan",
+    "name": "Ceiling light",
+    "description": "Ceiling light point: a circle with a cross, the IEC lamp sign that most plans understand. US plans often use a plain circle.",
+    "tags": [
+      "electrical"
+    ],
+    "width": 30,
+    "height": 30,
+    "file": "svg/plan/ceiling-light.svg",
+    "page": "https://getjotjam.com/library/plan#ceiling-light"
+  },
+  {
+    "slug": "recessed-downlight",
+    "category": "plan",
+    "name": "Recessed downlight",
+    "description": "Recessed ceiling light, drawn as a circle with a smaller ring about 16 cm across. No single standard; add a legend.",
+    "tags": [
+      "electrical"
+    ],
+    "width": 26,
+    "height": 26,
+    "file": "svg/plan/recessed-downlight.svg",
+    "page": "https://getjotjam.com/library/plan#recessed-downlight"
+  },
+  {
+    "slug": "wall-light",
+    "category": "plan",
+    "name": "Wall light",
+    "description": "Wall-mounted light: a crossed circle on a short bracket to the wall at the top. Symbols vary by country; add a legend.",
+    "tags": [
+      "electrical"
+    ],
+    "width": 30,
+    "height": 30,
+    "file": "svg/plan/wall-light.svg",
+    "page": "https://getjotjam.com/library/plan#wall-light"
+  },
+  {
+    "slug": "ceiling-fan",
+    "category": "plan",
+    "name": "Ceiling fan",
+    "description": "Ceiling fan with four blades and the 128 cm blade sweep dashed, drawn at real size.",
+    "tags": [
+      "electrical"
+    ],
+    "width": 140,
+    "height": 140,
+    "file": "svg/plan/ceiling-fan.svg",
+    "page": "https://getjotjam.com/library/plan#ceiling-fan"
+  },
+  {
+    "slug": "smoke-detector",
+    "category": "plan",
+    "name": "Smoke detector",
+    "description": "Ceiling smoke alarm, a circle marked SD as on many US house plans. Symbols vary by country; add a legend.",
+    "tags": [
+      "electrical"
+    ],
+    "width": 30,
+    "height": 30,
+    "file": "svg/plan/smoke-detector.svg",
+    "page": "https://getjotjam.com/library/plan#smoke-detector"
+  },
+  {
+    "slug": "distribution-board",
+    "category": "plan",
+    "name": "Electrical panel",
+    "description": "Distribution board or panelboard, a hatched box 50 × 14 cm against the wall. Some plans fill it solid; add a legend.",
+    "tags": [
+      "electrical"
+    ],
+    "width": 60,
+    "height": 24,
+    "file": "svg/plan/distribution-board.svg",
+    "page": "https://getjotjam.com/library/plan#distribution-board"
+  },
+  {
+    "slug": "data-outlet",
+    "category": "plan",
+    "name": "Data outlet",
+    "description": "Network or phone outlet drawn as a triangle on a line to the wall, as on many US and UK plans. Add a legend.",
+    "tags": [
+      "electrical"
+    ],
+    "width": 30,
+    "height": 28,
+    "file": "svg/plan/data-outlet.svg",
+    "page": "https://getjotjam.com/library/plan#data-outlet"
+  },
+  {
+    "slug": "tv-outlet",
+    "category": "plan",
+    "name": "TV outlet",
+    "description": "TV / antenna outlet: a circle marked TV with a line to the wall. Symbols vary by country; add a legend.",
+    "tags": [
+      "electrical"
+    ],
+    "width": 30,
+    "height": 30,
+    "file": "svg/plan/tv-outlet.svg",
+    "page": "https://getjotjam.com/library/plan#tv-outlet"
+  },
+  {
+    "slug": "doorbell",
+    "category": "plan",
+    "name": "Doorbell",
+    "description": "Doorbell or chime drawn as a small bell. Symbols vary by country; add a legend.",
+    "tags": [
+      "electrical"
+    ],
+    "width": 30,
+    "height": 30,
+    "file": "svg/plan/doorbell.svg",
+    "page": "https://getjotjam.com/library/plan#doorbell"
+  },
+  {
+    "slug": "exhaust-fan",
+    "category": "plan",
+    "name": "Exhaust fan",
+    "description": "Ceiling or wall extractor fan for bathrooms and kitchens: a square grille with a fan inside, 30 cm.",
+    "tags": [
+      "electrical",
+      "bathroom"
+    ],
+    "width": 40,
+    "height": 40,
+    "file": "svg/plan/exhaust-fan.svg",
+    "page": "https://getjotjam.com/library/plan#exhaust-fan"
+  },
+  {
+    "slug": "floor-drain",
+    "category": "plan",
+    "name": "Floor drain",
+    "description": "Square floor drain grate 15 × 15 cm, for showers, wet rooms, laundries and garages.",
+    "tags": [
+      "plumbing",
+      "bathroom"
+    ],
+    "width": 25,
+    "height": 25,
+    "file": "svg/plan/floor-drain.svg",
+    "page": "https://getjotjam.com/library/plan#floor-drain"
+  },
+  {
+    "slug": "water-heater",
+    "category": "plan",
+    "name": "Water heater",
+    "description": "Hot water tank 55 cm in diameter, marked WH.",
+    "tags": [
+      "plumbing"
+    ],
+    "width": 65,
+    "height": 65,
+    "file": "svg/plan/water-heater.svg",
+    "page": "https://getjotjam.com/library/plan#water-heater"
+  },
+  {
+    "slug": "urinal",
+    "category": "plan",
+    "name": "Urinal",
+    "description": "Wall-hung urinal about 36 cm wide and 35 cm deep; wall at the top.",
+    "tags": [
+      "plumbing",
+      "bathroom"
+    ],
+    "width": 50,
+    "height": 45,
+    "file": "svg/plan/urinal.svg",
+    "page": "https://getjotjam.com/library/plan#urinal"
+  },
+  {
+    "slug": "wall-hung-toilet",
+    "category": "plan",
+    "name": "Wall-hung toilet",
+    "description": "Wall-hung WC pan 36 × 54 cm with the concealed cistern frame dashed inside the wall.",
+    "tags": [
+      "plumbing",
+      "bathroom"
+    ],
+    "width": 46,
+    "height": 74,
+    "file": "svg/plan/wall-hung-toilet.svg",
+    "page": "https://getjotjam.com/library/plan#wall-hung-toilet"
+  },
+  {
+    "slug": "bidet",
+    "category": "plan",
+    "name": "Bidet",
+    "description": "Floor-standing bidet 36 × 55 cm with tap and drain; wall at the top.",
+    "tags": [
+      "plumbing",
+      "bathroom"
+    ],
+    "width": 46,
+    "height": 65,
+    "file": "svg/plan/bidet.svg",
+    "page": "https://getjotjam.com/library/plan#bidet"
+  },
+  {
+    "slug": "utility-sink",
+    "category": "plan",
+    "name": "Utility sink",
+    "description": "Deep laundry or utility tub in a 60 × 55 cm unit, tap at the back.",
+    "tags": [
+      "plumbing",
+      "kitchen"
+    ],
+    "width": 70,
+    "height": 65,
+    "file": "svg/plan/utility-sink.svg",
+    "page": "https://getjotjam.com/library/plan#utility-sink"
+  },
+  {
+    "slug": "dishwasher",
+    "category": "plan",
+    "name": "Dishwasher",
+    "description": "Built-in dishwasher 60 × 60 cm marked DW; the line near the front is the door.",
+    "tags": [
+      "plumbing",
+      "kitchen"
+    ],
+    "width": 70,
+    "height": 70,
+    "file": "svg/plan/dishwasher.svg",
+    "page": "https://getjotjam.com/library/plan#dishwasher"
+  },
+  {
+    "slug": "hose-bib",
+    "category": "plan",
+    "name": "Hose bib (outdoor tap)",
+    "description": "Outdoor tap on an outside wall: a line from the wall, a valve sign and HB.",
+    "tags": [
+      "plumbing",
+      "landscape"
+    ],
+    "width": 30,
+    "height": 36,
+    "file": "svg/plan/hose-bib.svg",
+    "page": "https://getjotjam.com/library/plan#hose-bib"
+  },
+  {
+    "slug": "cleanout",
+    "category": "plan",
+    "name": "Cleanout",
+    "description": "Drain cleanout (access point) drawn as a circle with a plug cross and CO.",
+    "tags": [
+      "plumbing"
+    ],
+    "width": 30,
+    "height": 32,
+    "file": "svg/plan/cleanout.svg",
+    "page": "https://getjotjam.com/library/plan#cleanout"
+  },
+  {
+    "slug": "conifer-plan",
+    "category": "plan",
+    "name": "Conifer (plan)",
+    "description": "Conifer seen from above with a spiky crown about 2 m across, branch lines and trunk.",
+    "tags": [
+      "landscape",
+      "plant"
+    ],
+    "width": 210,
+    "height": 210,
+    "file": "svg/plan/conifer-plan.svg",
+    "page": "https://getjotjam.com/library/plan#conifer-plan"
+  },
+  {
+    "slug": "palm-plan",
+    "category": "plan",
+    "name": "Palm tree (plan)",
+    "description": "Palm seen from above: nine fronds about 3 m across around the trunk.",
+    "tags": [
+      "landscape",
+      "plant"
+    ],
+    "width": 310,
+    "height": 310,
+    "file": "svg/plan/palm-plan.svg",
+    "page": "https://getjotjam.com/library/plan#palm-plan"
+  },
+  {
+    "slug": "hedge-plan",
+    "category": "plan",
+    "name": "Hedge (plan)",
+    "description": "Clipped hedge 3 m long and 80 cm wide with a scalloped edge; the dashed line is the planting row.",
+    "tags": [
+      "landscape",
+      "plant"
+    ],
+    "width": 310,
+    "height": 90,
+    "file": "svg/plan/hedge-plan.svg",
+    "page": "https://getjotjam.com/library/plan#hedge-plan"
+  },
+  {
+    "slug": "stepping-stones",
+    "category": "plan",
+    "name": "Stepping stones",
+    "description": "Five stepping stones about 45 × 35 cm along a curved garden path.",
+    "tags": [
+      "landscape"
+    ],
+    "width": 320,
+    "height": 140,
+    "file": "svg/plan/stepping-stones.svg",
+    "page": "https://getjotjam.com/library/plan#stepping-stones"
+  },
+  {
+    "slug": "garden-bed",
+    "category": "plan",
+    "name": "Raised garden bed",
+    "description": "Raised bed 240 × 120 cm with edging boards and nine plants.",
+    "tags": [
+      "landscape",
+      "plant"
+    ],
+    "width": 250,
+    "height": 130,
+    "file": "svg/plan/garden-bed.svg",
+    "page": "https://getjotjam.com/library/plan#garden-bed"
+  },
+  {
+    "slug": "contour-lines",
+    "category": "plan",
+    "name": "Contour lines",
+    "description": "Five contour lines on a 4 × 2.5 m patch of ground, with a heavier index contour in the middle.",
+    "tags": [
+      "landscape",
+      "annotation"
+    ],
+    "width": 400,
+    "height": 250,
+    "file": "svg/plan/contour-lines.svg",
+    "page": "https://getjotjam.com/library/plan#contour-lines"
+  },
+  {
+    "slug": "fence-gate",
+    "category": "plan",
+    "name": "Fence with gate",
+    "description": "Fence line with posts and a 100 cm garden gate, swing dashed.",
+    "tags": [
+      "landscape",
+      "door"
+    ],
+    "width": 420,
+    "height": 110,
+    "file": "svg/plan/fence-gate.svg",
+    "page": "https://getjotjam.com/library/plan#fence-gate"
+  },
+  {
+    "slug": "parking-space",
+    "category": "plan",
+    "name": "Parking space",
+    "description": "Parking bay 250 × 500 cm, open at the aisle end, with a wheel stop.",
+    "tags": [
+      "landscape",
+      "vehicle"
+    ],
+    "width": 260,
+    "height": 510,
+    "file": "svg/plan/parking-space.svg",
+    "page": "https://getjotjam.com/library/plan#parking-space"
+  },
+  {
+    "slug": "king-bed",
+    "category": "plan",
+    "name": "King-size bed",
+    "description": "Bed 180 × 200 cm with headboard, two pillows and folded-back sheet.",
+    "tags": [
+      "bed",
+      "furniture"
+    ],
+    "width": 190,
+    "height": 210,
+    "file": "svg/plan/king-bed.svg",
+    "page": "https://getjotjam.com/library/plan#king-bed"
+  },
+  {
+    "slug": "bunk-bed",
+    "category": "plan",
+    "name": "Bunk bed",
+    "description": "Bunk bed 90 × 200 cm with a ladder at the side; the dashed cross marks the upper bunk.",
+    "tags": [
+      "bed",
+      "furniture"
+    ],
+    "width": 115,
+    "height": 210,
+    "file": "svg/plan/bunk-bed.svg",
+    "page": "https://getjotjam.com/library/plan#bunk-bed"
+  },
+  {
+    "slug": "office-chair",
+    "category": "plan",
+    "name": "Office chair",
+    "description": "Swivel office chair with arms on a five-star base about 65 cm across.",
+    "tags": [
+      "seating",
+      "furniture"
+    ],
+    "width": 75,
+    "height": 75,
+    "file": "svg/plan/office-chair.svg",
+    "page": "https://getjotjam.com/library/plan#office-chair"
+  },
+  {
+    "slug": "conference-table",
+    "category": "plan",
+    "name": "Conference table",
+    "description": "Meeting table 240 × 110 cm with eight chairs: three on each long side and one at each end.",
+    "tags": [
+      "table",
+      "seating",
+      "furniture"
+    ],
+    "width": 340,
+    "height": 210,
+    "file": "svg/plan/conference-table.svg",
+    "page": "https://getjotjam.com/library/plan#conference-table"
+  },
+  {
+    "slug": "upright-piano",
+    "category": "plan",
+    "name": "Upright piano",
+    "description": "Upright piano about 150 × 55 cm with keyboard and a 70 cm bench; back to the wall at the top.",
+    "tags": [
+      "furniture"
+    ],
+    "width": 160,
+    "height": 105,
+    "file": "svg/plan/upright-piano.svg",
+    "page": "https://getjotjam.com/library/plan#upright-piano"
+  },
+  {
+    "slug": "rug",
+    "category": "plan",
+    "name": "Area rug",
+    "description": "Rug 200 × 300 cm with a border and fringed ends.",
+    "tags": [
+      "furniture"
+    ],
+    "width": 210,
+    "height": 315,
+    "file": "svg/plan/rug.svg",
+    "page": "https://getjotjam.com/library/plan#rug"
+  },
+  {
+    "slug": "person-plan",
+    "category": "plan",
+    "name": "Person from above",
+    "description": "Adult standing, seen from above: shoulders about 50 cm across, head and feet toward the front (bottom).",
+    "tags": [
+      "people"
+    ],
+    "width": 60,
+    "height": 48,
+    "file": "svg/plan/person-plan.svg",
+    "page": "https://getjotjam.com/library/plan#person-plan"
+  },
+  {
+    "slug": "person-seated-plan",
+    "category": "plan",
+    "name": "Seated person from above",
+    "description": "Adult sitting, seen from above: shoulders about 50 cm across, arms and knees forward, about 65 cm front to back.",
+    "tags": [
+      "people"
+    ],
+    "width": 60,
+    "height": 72,
+    "file": "svg/plan/person-seated-plan.svg",
+    "page": "https://getjotjam.com/library/plan#person-seated-plan"
+  },
+  {
+    "slug": "dining-chair",
+    "category": "plan",
+    "name": "Dining chair",
+    "description": "Single dining chair about 40 × 45 cm, backrest at the top.",
+    "tags": [
+      "seating",
+      "furniture"
+    ],
+    "width": 50,
+    "height": 52,
+    "file": "svg/plan/dining-chair.svg",
+    "page": "https://getjotjam.com/library/plan#dining-chair"
+  },
+  {
+    "slug": "squat-toilet",
+    "category": "plan",
+    "name": "Squat toilet",
+    "description": "Squat toilet pan about 40 × 60 cm set into the floor, with foot treads on both sides; hood at the bottom.",
+    "tags": [
+      "bathroom",
+      "plumbing"
+    ],
+    "width": 50,
+    "height": 70,
+    "file": "svg/plan/squat-toilet.svg",
+    "page": "https://getjotjam.com/library/plan#squat-toilet"
+  },
+  {
+    "slug": "booth-seating",
+    "category": "plan",
+    "name": "Booth seating",
+    "description": "Booth for four: two 120 cm benches, 55 cm deep, facing each other across a 100 × 60 cm table; backs at the top and bottom.",
+    "tags": [
+      "seating",
+      "table",
+      "furniture"
+    ],
+    "width": 130,
+    "height": 200,
+    "file": "svg/plan/booth-seating.svg",
+    "page": "https://getjotjam.com/library/plan#booth-seating"
+  },
+  {
+    "slug": "bar-counter",
+    "category": "plan",
+    "name": "Bar counter with stools",
+    "description": "Bar counter 230 × 55 cm with four bar stools about 34 cm across, 50 cm apart, along the front.",
+    "tags": [
+      "table",
+      "seating",
+      "furniture"
+    ],
+    "width": 240,
+    "height": 103,
+    "file": "svg/plan/bar-counter.svg",
+    "page": "https://getjotjam.com/library/plan#bar-counter"
+  },
+  {
+    "slug": "reception-desk",
+    "category": "plan",
+    "name": "Reception / checkout counter",
+    "description": "L-shaped counter 190 × 150 cm, 60 cm deep, with a raised ledge on the customer side and a chair inside the corner.",
+    "tags": [
+      "table",
+      "furniture"
+    ],
+    "width": 200,
+    "height": 160,
+    "file": "svg/plan/reception-desk.svg",
+    "page": "https://getjotjam.com/library/plan#reception-desk"
+  },
+  {
+    "slug": "duct-shaft",
+    "category": "plan",
+    "name": "Service shaft",
+    "description": "Service shaft 70 × 70 cm through the floor, marked with a cross.",
+    "tags": [
+      "structure"
+    ],
+    "width": 80,
+    "height": 80,
+    "file": "svg/plan/duct-shaft.svg",
+    "page": "https://getjotjam.com/library/plan#duct-shaft"
+  },
+  {
+    "slug": "grill-table",
+    "category": "plan",
+    "name": "Grill table (4 seats)",
+    "description": "Table 130 × 80 cm with a built-in grill 50 × 36 cm in the middle and four chairs on the long sides.",
+    "tags": [
+      "table",
+      "seating",
+      "furniture"
+    ],
+    "width": 140,
+    "height": 180,
+    "file": "svg/plan/grill-table.svg",
+    "page": "https://getjotjam.com/library/plan#grill-table"
+  },
+  {
+    "slug": "hot-pot-table",
+    "category": "plan",
+    "name": "Hot pot table (4 seats)",
+    "description": "Table 90 × 90 cm with a split hot pot about 36 cm across set into the middle, one chair on each side.",
+    "tags": [
+      "table",
+      "seating",
+      "furniture"
+    ],
+    "width": 190,
+    "height": 190,
+    "file": "svg/plan/hot-pot-table.svg",
+    "page": "https://getjotjam.com/library/plan#hot-pot-table"
+  },
+  {
+    "slug": "partition-screen",
+    "category": "plan",
+    "name": "Partition screen",
+    "description": "Low screen or planter divider 150 × 12 cm, the kind that separates tables in a restaurant.",
+    "tags": [
+      "wall",
+      "furniture"
+    ],
+    "width": 160,
+    "height": 22,
+    "file": "svg/plan/partition-screen.svg",
+    "page": "https://getjotjam.com/library/plan#partition-screen"
+  },
+  {
+    "slug": "work-table",
+    "category": "plan",
+    "name": "Stainless work table",
+    "description": "Commercial kitchen work table 150 × 70 cm with an upstand at the back and a shelf underneath (dashed).",
+    "tags": [
+      "kitchen",
+      "furniture"
+    ],
+    "width": 160,
+    "height": 80,
+    "file": "svg/plan/work-table.svg",
+    "page": "https://getjotjam.com/library/plan#work-table"
+  },
+  {
+    "slug": "commercial-fridge",
+    "category": "plan",
+    "name": "Commercial fridge (2 doors)",
+    "description": "Upright two-door fridge or freezer 120 × 70 cm, marked with a cross, doors along the front.",
+    "tags": [
+      "kitchen"
+    ],
+    "width": 130,
+    "height": 80,
+    "file": "svg/plan/commercial-fridge.svg",
+    "page": "https://getjotjam.com/library/plan#commercial-fridge"
+  },
+  {
+    "slug": "wall-cabinet",
+    "category": "plan",
+    "name": "Wall cabinet",
+    "description": "Wall-hung cabinet 120 × 35 cm above the counter, drawn dashed because it sits above the cut.",
+    "tags": [
+      "kitchen",
+      "furniture"
+    ],
+    "width": 130,
+    "height": 45,
+    "file": "svg/plan/wall-cabinet.svg",
+    "page": "https://getjotjam.com/library/plan#wall-cabinet"
+  },
+  {
+    "slug": "banquette",
+    "category": "plan",
+    "name": "Banquette",
+    "description": "Fixed bench along a wall, 240 × 55 cm, with a 14 cm back and three seat cushions.",
+    "tags": [
+      "seating",
+      "furniture"
+    ],
+    "width": 250,
+    "height": 65,
+    "file": "svg/plan/banquette.svg",
+    "page": "https://getjotjam.com/library/plan#banquette"
+  },
+  {
+    "slug": "bicycle-plan",
+    "category": "plan",
+    "name": "Bicycle (top view)",
+    "description": "Bicycle seen from above, about 60 × 175 cm, front wheel at the top.",
+    "tags": [
+      "vehicle"
+    ],
+    "width": 70,
+    "height": 185,
+    "file": "svg/plan/bicycle-plan.svg",
+    "page": "https://getjotjam.com/library/plan#bicycle-plan"
+  },
+  {
+    "slug": "wheelie-bin",
+    "category": "plan",
+    "name": "Wheelie bin",
+    "description": "Wheeled waste bin, 240-litre size, 58 × 74 cm, with the handle and wheels at the back.",
+    "tags": [
+      "landscape"
+    ],
+    "width": 68,
+    "height": 84,
+    "file": "svg/plan/wheelie-bin.svg",
+    "page": "https://getjotjam.com/library/plan#wheelie-bin"
+  },
+  {
+    "slug": "storage-chest",
+    "category": "plan",
+    "name": "Storage chest",
+    "description": "Low chest or toy box 90 × 45 cm; the line along the back is the lid hinge, the mark at the front the catch.",
+    "tags": [
+      "furniture"
+    ],
+    "width": 100,
+    "height": 55,
+    "file": "svg/plan/storage-chest.svg",
+    "page": "https://getjotjam.com/library/plan#storage-chest"
+  },
+  {
+    "slug": "bean-bag",
+    "category": "plan",
+    "name": "Bean bag",
+    "description": "Round bean-bag seat 85 cm across, with the dip where you sit.",
+    "tags": [
+      "seating",
+      "furniture"
+    ],
+    "width": 95,
+    "height": 95,
+    "file": "svg/plan/bean-bag.svg",
+    "page": "https://getjotjam.com/library/plan#bean-bag"
+  },
+  {
+    "slug": "bench",
+    "category": "plan",
+    "name": "Bench",
+    "description": "Bench without a back, 120 × 38 cm, with a slatted seat.",
+    "tags": [
+      "seating",
+      "furniture"
+    ],
+    "width": 130,
+    "height": 48,
+    "file": "svg/plan/bench.svg",
+    "page": "https://getjotjam.com/library/plan#bench"
+  },
+  {
+    "slug": "coat-hooks",
+    "category": "plan",
+    "name": "Coat hooks",
+    "description": "Wall rail 90 cm long with five hooks, 8 cm deep; the solid bar goes against the wall.",
+    "tags": [
+      "furniture"
+    ],
+    "width": 100,
+    "height": 18,
+    "file": "svg/plan/coat-hooks.svg",
+    "page": "https://getjotjam.com/library/plan#coat-hooks"
+  },
+  {
+    "slug": "wall-mirror",
+    "category": "plan",
+    "name": "Wall mirror",
+    "description": "Mirror on a wall, 60 cm wide and 4 cm deep; the short strokes mark the reflecting side.",
+    "tags": [
+      "furniture"
+    ],
+    "width": 70,
+    "height": 22,
+    "file": "svg/plan/wall-mirror.svg",
+    "page": "https://getjotjam.com/library/plan#wall-mirror"
+  },
+  {
+    "slug": "door-mat",
+    "category": "plan",
+    "name": "Door mat",
+    "description": "Door mat 80 × 50 cm with a ribbed surface.",
+    "tags": [
+      "furniture"
+    ],
+    "width": 90,
+    "height": 60,
+    "file": "svg/plan/door-mat.svg",
+    "page": "https://getjotjam.com/library/plan#door-mat"
+  },
+  {
+    "slug": "bath-mat",
+    "category": "plan",
+    "name": "Bath mat",
+    "description": "Bath mat 70 × 45 cm with rounded corners and a stitched border (dashed).",
+    "tags": [
+      "bathroom"
+    ],
+    "width": 80,
+    "height": 55,
+    "file": "svg/plan/bath-mat.svg",
+    "page": "https://getjotjam.com/library/plan#bath-mat"
+  },
+  {
+    "slug": "worktop",
+    "category": "plan",
+    "name": "Worktop",
+    "description": "Plain kitchen worktop 180 × 60 cm with no sink or hob; the dashed lines are the three 60 cm units underneath.",
+    "tags": [
+      "kitchen",
+      "furniture"
+    ],
+    "width": 190,
+    "height": 70,
+    "file": "svg/plan/worktop.svg",
+    "page": "https://getjotjam.com/library/plan#worktop"
+  },
+  {
+    "slug": "workbench",
+    "category": "plan",
+    "name": "Workbench",
+    "description": "Garage or workshop bench 160 × 65 cm with a tool tray along the back and a vice at the front.",
+    "tags": [
+      "table",
+      "furniture"
+    ],
+    "width": 170,
+    "height": 88,
+    "file": "svg/plan/workbench.svg",
+    "page": "https://getjotjam.com/library/plan#workbench"
+  },
+  {
+    "slug": "person-standing",
+    "category": "elevation",
+    "name": "Standing person",
+    "description": "Elevation figure of a standing adult, 175 cm tall, turned slightly sideways, for showing scale.",
+    "tags": [
+      "people"
+    ],
+    "width": 64,
+    "height": 184,
+    "file": "svg/elevation/person-standing.svg",
+    "page": "https://getjotjam.com/library/elevation#person-standing"
+  },
+  {
+    "slug": "person-walking",
+    "category": "elevation",
+    "name": "Walking person",
+    "description": "Side elevation of an adult walking mid-stride, 175 cm tall, for showing scale and movement.",
+    "tags": [
+      "people"
+    ],
+    "width": 80,
+    "height": 184,
+    "file": "svg/elevation/person-walking.svg",
+    "page": "https://getjotjam.com/library/elevation#person-walking"
+  },
+  {
+    "slug": "person-sitting",
+    "category": "elevation",
+    "name": "Seated person",
+    "description": "Side elevation of an adult seated on a simple chair, about 135 cm to the top of the head.",
+    "tags": [
+      "people",
+      "seating"
+    ],
+    "width": 90,
+    "height": 144,
+    "file": "svg/elevation/person-sitting.svg",
+    "page": "https://getjotjam.com/library/elevation#person-sitting"
+  },
+  {
+    "slug": "child",
+    "category": "elevation",
+    "name": "Child with balloon",
+    "description": "Elevation figure of a child about 110 cm tall holding a balloon on a string.",
+    "tags": [
+      "people"
+    ],
+    "width": 82,
+    "height": 170,
+    "file": "svg/elevation/child.svg",
+    "page": "https://getjotjam.com/library/elevation#child"
+  },
+  {
+    "slug": "deciduous-tree",
+    "category": "elevation",
+    "name": "Deciduous tree",
+    "description": "Elevation of a deciduous tree about 6 m tall and 4.5 m wide, with trunk, branches and a loose canopy.",
+    "tags": [
+      "plant"
+    ],
+    "width": 460,
+    "height": 608,
+    "file": "svg/elevation/deciduous-tree.svg",
+    "page": "https://getjotjam.com/library/elevation#deciduous-tree"
+  },
+  {
+    "slug": "conifer",
+    "category": "elevation",
+    "name": "Conifer",
+    "description": "Elevation of a conifer about 5 m tall with a layered triangular canopy and short trunk.",
+    "tags": [
+      "plant"
+    ],
+    "width": 260,
+    "height": 508,
+    "file": "svg/elevation/conifer.svg",
+    "page": "https://getjotjam.com/library/elevation#conifer"
+  },
+  {
+    "slug": "shrub",
+    "category": "elevation",
+    "name": "Shrub",
+    "description": "Elevation of a low rounded bush about 120 cm wide and 70 cm high.",
+    "tags": [
+      "plant"
+    ],
+    "width": 128,
+    "height": 70,
+    "file": "svg/elevation/shrub.svg",
+    "page": "https://getjotjam.com/library/elevation#shrub"
+  },
+  {
+    "slug": "car",
+    "category": "elevation",
+    "name": "Car (side)",
+    "description": "Side elevation of a hatchback car about 4 m long and 1.4 m high, with windows and two wheels.",
+    "tags": [
+      "vehicle"
+    ],
+    "width": 410,
+    "height": 158,
+    "file": "svg/elevation/car.svg",
+    "page": "https://getjotjam.com/library/elevation#car"
+  },
+  {
+    "slug": "bicycle",
+    "category": "elevation",
+    "name": "Bicycle (side)",
+    "description": "Side elevation of a bicycle about 175 cm long with two wheels, frame, saddle and handlebar.",
+    "tags": [
+      "vehicle"
+    ],
+    "width": 186,
+    "height": 94,
+    "file": "svg/elevation/bicycle.svg",
+    "page": "https://getjotjam.com/library/elevation#bicycle"
+  },
+  {
+    "slug": "panel-door",
+    "category": "elevation",
+    "name": "Panel door",
+    "description": "Elevation of a 90 × 210 cm four-panel door with frame and lever handle.",
+    "tags": [
+      "door"
+    ],
+    "width": 114,
+    "height": 226,
+    "file": "svg/elevation/panel-door.svg",
+    "page": "https://getjotjam.com/library/elevation#panel-door"
+  },
+  {
+    "slug": "window-elevation",
+    "category": "elevation",
+    "name": "Casement window",
+    "description": "Elevation of a 120 × 150 cm double casement window with mullion, sill and dashed opening lines.",
+    "tags": [
+      "window"
+    ],
+    "width": 136,
+    "height": 166,
+    "file": "svg/elevation/window-elevation.svg",
+    "page": "https://getjotjam.com/library/elevation#window-elevation"
+  },
+  {
+    "slug": "railing",
+    "category": "elevation",
+    "name": "Balcony railing",
+    "description": "Elevation of a balcony railing 200 cm long and 100 cm high with top rail, bottom rail and balusters.",
+    "tags": [
+      "railing"
+    ],
+    "width": 208,
+    "height": 108,
+    "file": "svg/elevation/railing.svg",
+    "page": "https://getjotjam.com/library/elevation#railing"
+  },
+  {
+    "slug": "level-marker",
+    "category": "elevation",
+    "name": "Level marker",
+    "description": "Level datum marker for elevations and sections: a horizontal line with a half-filled downward triangle.",
+    "tags": [
+      "annotation"
+    ],
+    "width": 68,
+    "height": 26,
+    "file": "svg/elevation/level-marker.svg",
+    "page": "https://getjotjam.com/library/elevation#level-marker"
+  },
+  {
+    "slug": "palm-tree",
+    "category": "elevation",
+    "name": "Palm tree",
+    "description": "Palm about 6 m tall with a slender trunk and a crown of fronds.",
+    "tags": [
+      "plant"
+    ],
+    "width": 300,
+    "height": 600,
+    "file": "svg/elevation/palm-tree.svg",
+    "page": "https://getjotjam.com/library/elevation#palm-tree"
+  },
+  {
+    "slug": "hedge",
+    "category": "elevation",
+    "name": "Hedge",
+    "description": "Clipped hedge about 2.9 m long and 90 cm tall.",
+    "tags": [
+      "plant"
+    ],
+    "width": 300,
+    "height": 115,
+    "file": "svg/elevation/hedge.svg",
+    "page": "https://getjotjam.com/library/elevation#hedge"
+  },
+  {
+    "slug": "wheelchair-user",
+    "category": "elevation",
+    "name": "Wheelchair user",
+    "description": "Person in a wheelchair seen from the side, about 130 cm tall seated.",
+    "tags": [
+      "people"
+    ],
+    "width": 110,
+    "height": 135,
+    "file": "svg/elevation/wheelchair-user.svg",
+    "page": "https://getjotjam.com/library/elevation#wheelchair-user"
+  },
+  {
+    "slug": "sliding-door-elevation",
+    "category": "elevation",
+    "name": "Sliding glass door",
+    "description": "Patio door 220 × 230 cm with two glazed panels; arrow shows the sliding panel.",
+    "tags": [
+      "door",
+      "window"
+    ],
+    "width": 230,
+    "height": 236,
+    "file": "svg/elevation/sliding-door-elevation.svg",
+    "page": "https://getjotjam.com/library/elevation#sliding-door-elevation"
+  },
+  {
+    "slug": "garage-door-elevation",
+    "category": "elevation",
+    "name": "Garage door (elevation)",
+    "description": "Sectional garage door 240 × 200 cm with four horizontal panels.",
+    "tags": [
+      "door",
+      "vehicle"
+    ],
+    "width": 270,
+    "height": 216,
+    "file": "svg/elevation/garage-door-elevation.svg",
+    "page": "https://getjotjam.com/library/elevation#garage-door-elevation"
+  },
+  {
+    "slug": "double-hung-window",
+    "category": "elevation",
+    "name": "Double-hung window",
+    "description": "Sash window 94 × 154 cm with two vertically sliding sashes and glazing bars.",
+    "tags": [
+      "window"
+    ],
+    "width": 110,
+    "height": 176,
+    "file": "svg/elevation/double-hung-window.svg",
+    "page": "https://getjotjam.com/library/elevation#double-hung-window"
+  },
+  {
+    "slug": "picket-fence",
+    "category": "elevation",
+    "name": "Picket fence",
+    "description": "Timber picket fence about 1 m tall, 2.5 m long, with two rails.",
+    "tags": [
+      "railing"
+    ],
+    "width": 255,
+    "height": 120,
+    "file": "svg/elevation/picket-fence.svg",
+    "page": "https://getjotjam.com/library/elevation#picket-fence"
+  },
+  {
+    "slug": "street-lamp",
+    "category": "elevation",
+    "name": "Street lamp",
+    "description": "Post-top street light about 4.5 m tall with a curved arm.",
+    "tags": [
+      "furniture"
+    ],
+    "width": 110,
+    "height": 460,
+    "file": "svg/elevation/street-lamp.svg",
+    "page": "https://getjotjam.com/library/elevation#street-lamp"
+  },
+  {
+    "slug": "park-bench",
+    "category": "elevation",
+    "name": "Park bench",
+    "description": "Bench 180 cm long with a seat at 45 cm, two back slats up to 82 cm and armrests.",
+    "tags": [
+      "seating",
+      "furniture",
+      "landscape"
+    ],
+    "width": 190,
+    "height": 95,
+    "file": "svg/elevation/park-bench.svg",
+    "page": "https://getjotjam.com/library/elevation#park-bench"
+  },
+  {
+    "slug": "potted-plant-elevation",
+    "category": "elevation",
+    "name": "Potted plant (elevation)",
+    "description": "Leafy indoor plant in a 40 cm pot, about 115 cm tall and 80 cm across.",
+    "tags": [
+      "plant"
+    ],
+    "width": 94,
+    "height": 135,
+    "file": "svg/elevation/potted-plant-elevation.svg",
+    "page": "https://getjotjam.com/library/elevation#potted-plant-elevation"
+  },
+  {
+    "slug": "kitchen-elevation",
+    "category": "elevation",
+    "name": "Kitchen elevation",
+    "description": "Kitchen run 240 cm long: four 60 cm base units under a worktop at 90 cm, wall cabinets from 145 to 215 cm and a cooker hood.",
+    "tags": [
+      "kitchen",
+      "furniture"
+    ],
+    "width": 250,
+    "height": 225,
+    "file": "svg/elevation/kitchen-elevation.svg",
+    "page": "https://getjotjam.com/library/elevation#kitchen-elevation"
+  },
+  {
+    "slug": "toilet-elevation",
+    "category": "elevation",
+    "name": "Toilet (side)",
+    "description": "Side view of a close-coupled toilet: seat at about 42 cm, cistern top at 80 cm, about 68 cm from the wall.",
+    "tags": [
+      "bathroom"
+    ],
+    "width": 82,
+    "height": 93,
+    "file": "svg/elevation/toilet-elevation.svg",
+    "page": "https://getjotjam.com/library/elevation#toilet-elevation"
+  },
+  {
+    "slug": "hatch-concrete",
+    "category": "section",
+    "name": "Concrete hatch",
+    "description": "Section hatch for cast concrete: scattered aggregate triangles and dots. Use for cut slabs, walls and footings.",
+    "tags": [
+      "material"
+    ],
+    "width": 170,
+    "height": 110,
+    "file": "svg/section/hatch-concrete.svg",
+    "page": "https://getjotjam.com/library/section#hatch-concrete"
+  },
+  {
+    "slug": "hatch-brick",
+    "category": "section",
+    "name": "Brick hatch",
+    "description": "Section hatch for brickwork: 45° parallel lines. Use for cut masonry walls.",
+    "tags": [
+      "material"
+    ],
+    "width": 170,
+    "height": 110,
+    "file": "svg/section/hatch-brick.svg",
+    "page": "https://getjotjam.com/library/section#hatch-brick"
+  },
+  {
+    "slug": "hatch-earth",
+    "category": "section",
+    "name": "Earth hatch",
+    "description": "Section hatch for earth or soil below a ground line, drawn as groups of short diagonal strokes.",
+    "tags": [
+      "material"
+    ],
+    "width": 170,
+    "height": 110,
+    "file": "svg/section/hatch-earth.svg",
+    "page": "https://getjotjam.com/library/section#hatch-earth"
+  },
+  {
+    "slug": "hatch-insulation",
+    "category": "section",
+    "name": "Insulation hatch",
+    "description": "Section hatch for soft insulation batts as a continuous looping curve. Use in walls, roofs and floors.",
+    "tags": [
+      "material"
+    ],
+    "width": 170,
+    "height": 110,
+    "file": "svg/section/hatch-insulation.svg",
+    "page": "https://getjotjam.com/library/section#hatch-insulation"
+  },
+  {
+    "slug": "hatch-timber",
+    "category": "section",
+    "name": "Timber hatch",
+    "description": "Section hatch for cut timber: end-grain growth rings with a diagonal cross. Use for joists, posts and beams.",
+    "tags": [
+      "material"
+    ],
+    "width": 170,
+    "height": 110,
+    "file": "svg/section/hatch-timber.svg",
+    "page": "https://getjotjam.com/library/section#hatch-timber"
+  },
+  {
+    "slug": "hatch-gravel",
+    "category": "section",
+    "name": "Gravel hatch",
+    "description": "Section hatch for gravel or hardcore: loosely packed pebble shapes. Use for sub-base and drainage layers.",
+    "tags": [
+      "material"
+    ],
+    "width": 170,
+    "height": 110,
+    "file": "svg/section/hatch-gravel.svg",
+    "page": "https://getjotjam.com/library/section#hatch-gravel"
+  },
+  {
+    "slug": "floor-slab",
+    "category": "section",
+    "name": "Floor slab section",
+    "description": "Concrete floor slab in section with screed and floor finish on top. Use in building sections and floor details.",
+    "tags": [
+      "structure"
+    ],
+    "width": 250,
+    "height": 40,
+    "file": "svg/section/floor-slab.svg",
+    "page": "https://getjotjam.com/library/section#floor-slab"
+  },
+  {
+    "slug": "cavity-wall",
+    "category": "section",
+    "name": "Cavity wall section",
+    "description": "Cavity wall in section: brick outer leaf, cavity with insulation, block inner leaf.",
+    "tags": [
+      "wall",
+      "material"
+    ],
+    "width": 50,
+    "height": 210,
+    "file": "svg/section/cavity-wall.svg",
+    "page": "https://getjotjam.com/library/section#cavity-wall"
+  },
+  {
+    "slug": "stair-section",
+    "category": "section",
+    "name": "Stair section",
+    "description": "Concrete stair in section with 8 risers, treads, sloped waist slab and top landing.",
+    "tags": [
+      "stair"
+    ],
+    "width": 252,
+    "height": 154,
+    "file": "svg/section/stair-section.svg",
+    "page": "https://getjotjam.com/library/section#stair-section"
+  },
+  {
+    "slug": "strip-footing",
+    "category": "section",
+    "name": "Strip footing",
+    "description": "Strip foundation in section: wall on a wider concrete footing set in earth below the ground line.",
+    "tags": [
+      "structure",
+      "wall"
+    ],
+    "width": 170,
+    "height": 150,
+    "file": "svg/section/strip-footing.svg",
+    "page": "https://getjotjam.com/library/section#strip-footing"
+  },
+  {
+    "slug": "flat-roof",
+    "category": "section",
+    "name": "Flat roof parapet",
+    "description": "Flat roof edge in section: slab, insulation, membrane turned up a parapet wall with coping.",
+    "tags": [
+      "roof",
+      "structure"
+    ],
+    "width": 190,
+    "height": 130,
+    "file": "svg/section/flat-roof.svg",
+    "page": "https://getjotjam.com/library/section#flat-roof"
+  },
+  {
+    "slug": "section-mark",
+    "category": "section",
+    "name": "Section mark",
+    "description": "Section cut line with end circles and filled arrowheads showing the view direction. Use on plans.",
+    "tags": [
+      "annotation"
+    ],
+    "width": 200,
+    "height": 40,
+    "file": "svg/section/section-mark.svg",
+    "page": "https://getjotjam.com/library/section#section-mark"
+  },
+  {
+    "slug": "hatch-steel",
+    "category": "section",
+    "name": "Steel hatch",
+    "description": "Section hatch for steel and metal: pairs of close 45° lines.",
+    "tags": [
+      "material"
+    ],
+    "width": 170,
+    "height": 110,
+    "file": "svg/section/hatch-steel.svg",
+    "page": "https://getjotjam.com/library/section#hatch-steel"
+  },
+  {
+    "slug": "hatch-sand",
+    "category": "section",
+    "name": "Sand hatch",
+    "description": "Section hatch for sand, screed and mortar beds: fine random dots.",
+    "tags": [
+      "material"
+    ],
+    "width": 170,
+    "height": 110,
+    "file": "svg/section/hatch-sand.svg",
+    "page": "https://getjotjam.com/library/section#hatch-sand"
+  },
+  {
+    "slug": "hatch-stone",
+    "category": "section",
+    "name": "Stone hatch",
+    "description": "Section hatch for natural stone and rubble masonry: irregular stones.",
+    "tags": [
+      "material"
+    ],
+    "width": 170,
+    "height": 110,
+    "file": "svg/section/hatch-stone.svg",
+    "page": "https://getjotjam.com/library/section#hatch-stone"
+  },
+  {
+    "slug": "hatch-glass",
+    "category": "section",
+    "name": "Glass hatch",
+    "description": "Section hatch for glass: short paired diagonal strokes.",
+    "tags": [
+      "material",
+      "window"
+    ],
+    "width": 170,
+    "height": 110,
+    "file": "svg/section/hatch-glass.svg",
+    "page": "https://getjotjam.com/library/section#hatch-glass"
+  },
+  {
+    "slug": "pitched-roof",
+    "category": "section",
+    "name": "Pitched roof section",
+    "description": "Section through a 35° gable roof: tiles, rafters, insulation, collar tie and wall plates.",
+    "tags": [
+      "roof",
+      "structure"
+    ],
+    "width": 300,
+    "height": 150,
+    "file": "svg/section/pitched-roof.svg",
+    "page": "https://getjotjam.com/library/section#pitched-roof"
+  },
+  {
+    "slug": "break-line",
+    "category": "section",
+    "name": "Break line",
+    "description": "Zigzag break line that shows a drawing has been cut short.",
+    "tags": [
+      "annotation"
+    ],
+    "width": 200,
+    "height": 40,
+    "file": "svg/section/break-line.svg",
+    "page": "https://getjotjam.com/library/section#break-line"
+  },
+  {
+    "slug": "joist-floor",
+    "category": "section",
+    "name": "Timber joist floor",
+    "description": "Timber floor in section: boards on 5 × 22 cm joists at 40 cm centres, 10 cm insulation between the joists and a plasterboard ceiling.",
+    "tags": [
+      "structure",
+      "material"
+    ],
+    "width": 250,
+    "height": 36,
+    "file": "svg/section/joist-floor.svg",
+    "page": "https://getjotjam.com/library/section#joist-floor"
+  },
+  {
+    "slug": "ground-slab",
+    "category": "section",
+    "name": "Ground slab section",
+    "description": "Ground floor in section: 15 cm concrete slab on a membrane, 10 cm insulation, 5 cm sand blinding and 15 cm hardcore on earth.",
+    "tags": [
+      "structure",
+      "material"
+    ],
+    "width": 250,
+    "height": 75,
+    "file": "svg/section/ground-slab.svg",
+    "page": "https://getjotjam.com/library/section#ground-slab"
+  },
+  {
+    "slug": "retaining-wall",
+    "category": "section",
+    "name": "Retaining wall",
+    "description": "Cantilever concrete retaining wall holding back 1.4 m of earth: 25 cm stem, 130 cm wide base, gravel drainage and a drain pipe at the heel.",
+    "tags": [
+      "wall",
+      "structure",
+      "landscape"
+    ],
+    "width": 260,
+    "height": 225,
+    "file": "svg/section/retaining-wall.svg",
+    "page": "https://getjotjam.com/library/section#retaining-wall"
+  },
+  {
+    "slug": "window-section",
+    "category": "section",
+    "name": "Window section",
+    "description": "Window cut through a 30 cm brick wall: concrete lintel, double-glazed frame, outside sill with a drip and an inside window board; opening 150 cm high.",
+    "tags": [
+      "window",
+      "wall"
+    ],
+    "width": 50,
+    "height": 260,
+    "file": "svg/section/window-section.svg",
+    "page": "https://getjotjam.com/library/section#window-section"
+  },
+  {
+    "slug": "axon-box",
+    "category": "axon",
+    "name": "Massing box",
+    "description": "Isometric massing cube, 100 × 100 × 100 cm, with shaded side faces.",
+    "tags": [
+      "structure"
+    ],
+    "width": 186,
+    "height": 212,
+    "file": "svg/axon/axon-box.svg",
+    "page": "https://getjotjam.com/library/axon#axon-box"
+  },
+  {
+    "slug": "axon-l-block",
+    "category": "axon",
+    "name": "L-shaped massing block",
+    "description": "Isometric L-shaped massing block, 200 × 200 cm footprint with a 100 × 100 cm notch, 100 cm high.",
+    "tags": [
+      "structure"
+    ],
+    "width": 359,
+    "height": 262,
+    "file": "svg/axon/axon-l-block.svg",
+    "page": "https://getjotjam.com/library/axon#axon-l-block"
+  },
+  {
+    "slug": "axon-gable-house",
+    "category": "axon",
+    "name": "Gabled house",
+    "description": "Isometric small gabled house, 200 × 300 cm footprint, 250 cm walls, 400 cm ridge, with a door and two windows.",
+    "tags": [
+      "roof",
+      "door",
+      "window"
+    ],
+    "width": 446,
+    "height": 612,
+    "file": "svg/axon/axon-gable-house.svg",
+    "page": "https://getjotjam.com/library/axon#axon-gable-house"
+  },
+  {
+    "slug": "axon-stair",
+    "category": "axon",
+    "name": "Axonometric stair",
+    "description": "Isometric straight stair as a solid, 100 cm wide, 8 steps of 17.5 cm rise and 28 cm going.",
+    "tags": [
+      "stair"
+    ],
+    "width": 293,
+    "height": 314,
+    "file": "svg/axon/axon-stair.svg",
+    "page": "https://getjotjam.com/library/axon#axon-stair"
+  },
+  {
+    "slug": "axon-wall-opening",
+    "category": "axon",
+    "name": "Wall with door opening",
+    "description": "Isometric wall 300 cm long, 20 cm thick, 250 cm high, with a 90 × 210 cm door opening.",
+    "tags": [
+      "wall",
+      "door"
+    ],
+    "width": 290,
+    "height": 422,
+    "file": "svg/axon/axon-wall-opening.svg",
+    "page": "https://getjotjam.com/library/axon#axon-wall-opening"
+  },
+  {
+    "slug": "axon-column-beam",
+    "category": "axon",
+    "name": "Column and beam frame",
+    "description": "Isometric frame of two 30 × 30 × 280 cm columns carrying a beam spanning 300 cm.",
+    "tags": [
+      "structure"
+    ],
+    "width": 298,
+    "height": 497,
+    "file": "svg/axon/axon-column-beam.svg",
+    "page": "https://getjotjam.com/library/axon#axon-column-beam"
+  },
+  {
+    "slug": "axon-table",
+    "category": "axon",
+    "name": "Axonometric table",
+    "description": "Isometric table, 160 × 90 cm top at 75 cm high, on four legs.",
+    "tags": [
+      "table",
+      "furniture"
+    ],
+    "width": 229,
+    "height": 208,
+    "file": "svg/axon/axon-table.svg",
+    "page": "https://getjotjam.com/library/axon#axon-table"
+  },
+  {
+    "slug": "axon-chair",
+    "category": "axon",
+    "name": "Axonometric chair",
+    "description": "Isometric chair, 45 × 50 cm seat at 45 cm, backrest up to 85 cm, on four legs.",
+    "tags": [
+      "seating",
+      "furniture"
+    ],
+    "width": 95,
+    "height": 145,
+    "file": "svg/axon/axon-chair.svg",
+    "page": "https://getjotjam.com/library/axon#axon-chair"
+  },
+  {
+    "slug": "axon-bed",
+    "category": "axon",
+    "name": "Axonometric bed",
+    "description": "Isometric double bed, 160 × 200 cm, 45 cm high, with headboard and two pillows.",
+    "tags": [
+      "bed",
+      "furniture"
+    ],
+    "width": 324,
+    "height": 292,
+    "file": "svg/axon/axon-bed.svg",
+    "page": "https://getjotjam.com/library/axon#axon-bed"
+  },
+  {
+    "slug": "axon-sofa",
+    "category": "axon",
+    "name": "Axonometric sofa",
+    "description": "Isometric three-seat sofa, 220 × 90 × 80 cm, with arms, back and three seat cushions.",
+    "tags": [
+      "seating",
+      "furniture"
+    ],
+    "width": 281,
+    "height": 247,
+    "file": "svg/axon/axon-sofa.svg",
+    "page": "https://getjotjam.com/library/axon#axon-sofa"
+  },
+  {
+    "slug": "axon-tree",
+    "category": "axon",
+    "name": "Axonometric tree",
+    "description": "Tree with trunk and rounded cloud canopy, about 360 cm tall, with an isometric ground shadow.",
+    "tags": [
+      "plant"
+    ],
+    "width": 282,
+    "height": 457,
+    "file": "svg/axon/axon-tree.svg",
+    "page": "https://getjotjam.com/library/axon#axon-tree"
+  },
+  {
+    "slug": "axon-person",
+    "category": "axon",
+    "name": "Axonometric person",
+    "description": "Standing person silhouette, 175 cm tall, with an isometric ground shadow.",
+    "tags": [
+      "people"
+    ],
+    "width": 86,
+    "height": 210,
+    "file": "svg/axon/axon-person.svg",
+    "page": "https://getjotjam.com/library/axon#axon-person"
+  },
+  {
+    "slug": "axon-cabinet",
+    "category": "axon",
+    "name": "Axonometric wardrobe",
+    "description": "Isometric wardrobe 100 × 60 × 200 cm with two doors and a plinth.",
+    "tags": [
+      "furniture"
+    ],
+    "width": 151,
+    "height": 292,
+    "file": "svg/axon/axon-cabinet.svg",
+    "page": "https://getjotjam.com/library/axon#axon-cabinet"
+  },
+  {
+    "slug": "axon-shed-house",
+    "category": "axon",
+    "name": "Shed-roof house",
+    "description": "Isometric house 3 × 4 m with a single-pitch (mono-pitch) roof, a door and two windows.",
+    "tags": [
+      "roof"
+    ],
+    "width": 618,
+    "height": 782,
+    "file": "svg/axon/axon-shed-house.svg",
+    "page": "https://getjotjam.com/library/axon#axon-shed-house"
+  },
+  {
+    "slug": "axon-hip-house",
+    "category": "axon",
+    "name": "Hip-roof house",
+    "description": "Isometric house 4 × 4 m with a pyramid hip roof, a door and windows.",
+    "tags": [
+      "roof"
+    ],
+    "width": 705,
+    "height": 692,
+    "file": "svg/axon/axon-hip-house.svg",
+    "page": "https://getjotjam.com/library/axon#axon-hip-house"
+  },
+  {
+    "slug": "axon-cylinder",
+    "category": "axon",
+    "name": "Axonometric cylinder",
+    "description": "Isometric cylinder 120 cm across and 200 cm tall: a round column, tank or silo.",
+    "tags": [
+      "structure"
+    ],
+    "width": 159,
+    "height": 297,
+    "file": "svg/axon/axon-cylinder.svg",
+    "page": "https://getjotjam.com/library/axon#axon-cylinder"
+  },
+  {
+    "slug": "axon-ramp",
+    "category": "axon",
+    "name": "Axonometric ramp",
+    "description": "Isometric ramp 120 cm wide rising 60 cm over 7.2 m (1:12), with a 150 cm top landing and handrails at 90 cm on both sides.",
+    "tags": [
+      "stair",
+      "structure",
+      "railing"
+    ],
+    "width": 870,
+    "height": 592,
+    "file": "svg/axon/axon-ramp.svg",
+    "page": "https://getjotjam.com/library/axon#axon-ramp"
+  },
+  {
+    "slug": "axon-flat-house",
+    "category": "axon",
+    "name": "Flat-roof house",
+    "description": "Isometric house 5 × 4 m with a flat roof behind a 40 cm parapet, 3 m to the top, with a door and two windows.",
+    "tags": [
+      "roof",
+      "door",
+      "window"
+    ],
+    "width": 792,
+    "height": 762,
+    "file": "svg/axon/axon-flat-house.svg",
+    "page": "https://getjotjam.com/library/axon#axon-flat-house"
+  },
+  {
+    "slug": "axon-bathtub",
+    "category": "axon",
+    "name": "Axonometric bathtub",
+    "description": "Isometric built-in bathtub 170 × 75 cm, 55 cm high, with an 8 cm rim and a tap on the end.",
+    "tags": [
+      "bathroom"
+    ],
+    "width": 225,
+    "height": 190,
+    "file": "svg/axon/axon-bathtub.svg",
+    "page": "https://getjotjam.com/library/axon#axon-bathtub"
+  },
+  {
+    "slug": "axon-bookshelf",
+    "category": "axon",
+    "name": "Axonometric bookshelf",
+    "description": "Isometric open bookshelf 90 × 30 × 200 cm with four shelves and books.",
+    "tags": [
+      "furniture"
+    ],
+    "width": 116,
+    "height": 272,
+    "file": "svg/axon/axon-bookshelf.svg",
+    "page": "https://getjotjam.com/library/axon#axon-bookshelf"
+  }
+]

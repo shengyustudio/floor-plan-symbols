@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" stroke-linecap="round" stroke-linejoin="round">
+  <!-- duct-shaft · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 5H75V75H5Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M5 5L75 75M75 5L5 75" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+</svg>

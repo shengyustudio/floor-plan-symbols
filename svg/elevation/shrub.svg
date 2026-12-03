@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="70" viewBox="0 0 128 70" stroke-linecap="round" stroke-linejoin="round">
+  <!-- shrub · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M8 66C3 56 4 42 14 38C14 26 28 18 38 22C42 8 60 4 68 14C76 2 96 4 100 18C112 16 123 28 118 40C125 48 124 60 120 66Z" stroke="#2B1D18" stroke-width="2" fill="#2B1D18" fill-opacity="0.1"/>
+  <path d="M30 50Q36 42 44 46M62 34Q70 26 78 32M86 52Q92 44 100 48M48 22Q54 18 58 22" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M4 66H124" stroke="#2B1D18" stroke-width="2" fill="none"/>
+</svg>

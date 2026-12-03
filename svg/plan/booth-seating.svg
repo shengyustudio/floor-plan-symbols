@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="200" viewBox="0 0 130 200" stroke-linecap="round" stroke-linejoin="round">
+  <!-- booth-seating · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M9 5H121A4 4 0 0 1 125 9V56A4 4 0 0 1 121 60H9A4 4 0 0 1 5 56V9A4 4 0 0 1 9 5ZM9 140H121A4 4 0 0 1 125 144V191A4 4 0 0 1 121 195H9A4 4 0 0 1 5 191V144A4 4 0 0 1 9 140Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M5 19H125M5 181H125" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M65 19V60M65 140V181" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M15 70H115V130H15Z" stroke="#2B1D18" stroke-width="2.5" fill="#2B1D18" fill-opacity="0.1"/>
+</svg>

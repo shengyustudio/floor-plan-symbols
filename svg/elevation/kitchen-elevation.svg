@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="225" viewBox="0 0 250 225" stroke-linecap="round" stroke-linejoin="round">
+  <!-- kitchen-elevation · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 210H245V134H5Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M9 220H241M9 220V210M241 220V210" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M3 130H247V134H3Z" stroke="#2B1D18" stroke-width="2.5" fill="#2B1D18" fill-opacity="0.15"/>
+  <path d="M6 186H64V210H6ZM6 160H64V185.5H6ZM6 134.5H64V159.5H6ZM66 134.5H124V209.5H66ZM126 134.5H184V209.5H126ZM126 134.5H184V144.5H126ZM132 151H178V191H132ZM186 134.5H244V209.5H186Z" stroke="#2B1D18" stroke-width="1.5" fill="none"/>
+  <path d="M27 190H43M27 164H43M27 138.5H43M119 140V156M135 148H175M191 140V156" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M133.2 139.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0ZM141.2 139.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0ZM165.2 139.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0ZM173.2 139.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M138 158L146 166M143 158L155 170" stroke="#2B1D18" stroke-width="0.8" fill="none"/>
+  <path d="M91 130V108Q91 102 97 102Q103 102 103 109M88 130H94M91 123H85" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M5 5H65V75H5ZM65 5H125V75H65ZM185 5H245V75H185Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M6 6H64V74H6ZM66 6H124V74H66ZM186 6H244V74H186Z" stroke="#2B1D18" stroke-width="1.5" fill="none"/>
+  <path d="M57 70V58M73 70V58M237 70V58" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M127 70H183L177 58H133Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M143 58V5H167V58" stroke="#2B1D18" stroke-width="2" fill="none"/>
+</svg>

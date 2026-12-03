@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="216" viewBox="0 0 270 216" stroke-linecap="round" stroke-linejoin="round">
+  <!-- garage-door-elevation · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 212V5H265V212" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M2 212H268" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M14 14H256V206H14Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M14 60H256M14 110H256M14 160H256" stroke="#2B1D18" stroke-width="1.5" fill="none"/>
+  <path d="M44 14V206M74 14V206M104 14V206M134 14V206M164 14V206M194 14V206M224 14V206M254 14V206" stroke="#2B1D18" stroke-width="0.8" fill="none"/>
+  <path d="M120 185H150" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+</svg>

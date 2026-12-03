@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="315" viewBox="0 0 210 315" stroke-linecap="round" stroke-linejoin="round">
+  <!-- rug · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 8H205V307H5Z" stroke="#2B1D18" stroke-width="1.5" fill="none"/>
+  <path d="M20 23H190V292H20Z" stroke="#2B1D18" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+  <path d="M10 3V8M10 307V312M20 3V8M20 307V312M30 3V8M30 307V312M40 3V8M40 307V312M50 3V8M50 307V312M60 3V8M60 307V312M70 3V8M70 307V312M80 3V8M80 307V312M90 3V8M90 307V312M100 3V8M100 307V312M110 3V8M110 307V312M120 3V8M120 307V312M130 3V8M130 307V312M140 3V8M140 307V312M150 3V8M150 307V312M160 3V8M160 307V312M170 3V8M170 307V312M180 3V8M180 307V312M190 3V8M190 307V312M200 3V8M200 307V312" stroke="#2B1D18" stroke-width="1" fill="none"/>
+</svg>

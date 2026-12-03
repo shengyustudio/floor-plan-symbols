@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="200" viewBox="0 0 190 200" stroke-linecap="round" stroke-linejoin="round">
+  <!-- elevator · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 5H185V195H5Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M20 20H170V160H20Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M20 20L170 160M170 20L20 160" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M50 178H95M95 182H140" stroke="#2B1D18" stroke-width="3" fill="none"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="95" viewBox="0 0 190 95" stroke-linecap="round" stroke-linejoin="round">
+  <!-- park-bench · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M12 90V8H18V90M172 90V8H178V90" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M7 90H23M167 90H183" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M18 45H172V50H18ZM18 8H172V16H18ZM18 20H172V28H18Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M8 30H28Q31 31.5 28 33H8Q5 31.5 8 30ZM182 30H162Q159 31.5 162 33H182Q185 31.5 182 30ZM25 33V45M165 33V45" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M18 53H172" stroke="#2B1D18" stroke-width="1.5" fill="none"/>
+  <path d="M93 53V90M97 53V90" stroke="#2B1D18" stroke-width="1.5" fill="none"/>
+  <path d="M35 47.5H75M110 47.5H150M45 12H95M115 24H160" stroke="#2B1D18" stroke-width="0.8" fill="none"/>
+</svg>

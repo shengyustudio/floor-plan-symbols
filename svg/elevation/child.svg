@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="170" viewBox="0 0 82 170" stroke-linecap="round" stroke-linejoin="round">
+  <!-- child · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M55 72C52 60 61 52 64 39" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M64 4C72 4 77 12 77 20C77 30 70 36 64 36C58 36 51 30 51 20C51 12 56 4 64 4Z" stroke="#2B1D18" stroke-width="2" fill="#2B1D18" fill-opacity="0.12"/>
+  <path d="M61.5 39L66.5 39L64 36Z" stroke="#2B1D18" stroke-width="1" fill="#2B1D18" fill-opacity="1"/>
+  <path d="M26 77C22 80 18 80 16 83C14 87 14 94 13 102L11 117C11 121 15 121 16 117L18 101L19 120L19 146L18 160C16 162 15 165 18 165L28 165L28 160L29 146L30 124L31 146L32 160L32 165L42 165C45 165 44 162 42 160L41 146L41 120L42 96L50 86L57 76C59 71 54 69 52 72L44 82C41 80 37 80 34 77Z" stroke="#2B1D18" stroke-width="2" fill="#2B1D18" fill-opacity="0.1"/>
+  <path d="M20.5 66.5C20.5 60.5 24.5 56 30 56C35.5 56 39.5 60.5 39.5 66.5C39.5 72.5 35.5 77 30 77C24.5 77 20.5 72.5 20.5 66.5Z" stroke="#2B1D18" stroke-width="2" fill="#2B1D18" fill-opacity="0.1"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="310" height="90" viewBox="0 0 310 90" stroke-linecap="round" stroke-linejoin="round">
+  <!-- hedge-plan · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M20 15A14 14 0 0 1 47 15A14 14 0 0 1 74 15A14 14 0 0 1 101 15A14 14 0 0 1 128 15A14 14 0 0 1 155 15A14 14 0 0 1 182 15A14 14 0 0 1 209 15A14 14 0 0 1 236 15A14 14 0 0 1 263 15A14 14 0 0 1 290 15A40 40 0 0 1 290 75A14 14 0 0 1 263 75A14 14 0 0 1 236 75A14 14 0 0 1 209 75A14 14 0 0 1 182 75A14 14 0 0 1 155 75A14 14 0 0 1 128 75A14 14 0 0 1 101 75A14 14 0 0 1 74 75A14 14 0 0 1 47 75A14 14 0 0 1 20 75A40 40 0 0 1 20 15Z" stroke="#2B1D18" stroke-width="2" fill="#2B1D18" fill-opacity="0.08"/>
+  <path d="M25 45H285" stroke="#2B1D18" stroke-width="1" fill="none" stroke-dasharray="6 4"/>
+  <path d="M40 45L48 33M55 45L63 57M70 45L78 33M85 45L93 57M100 45L108 33M115 45L123 57M130 45L138 33M145 45L153 57M160 45L168 33M175 45L183 57M190 45L198 33M205 45L213 57M220 45L228 33M235 45L243 57M250 45L258 33M265 45L273 57" stroke="#2B1D18" stroke-width="1" fill="none"/>
+</svg>

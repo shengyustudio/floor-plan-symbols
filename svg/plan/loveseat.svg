@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="100" viewBox="0 0 160 100" stroke-linecap="round" stroke-linejoin="round">
+  <!-- loveseat · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M11 5H149A6 6 0 0 1 155 11V89A6 6 0 0 1 149 95H11A6 6 0 0 1 5 89V11A6 6 0 0 1 11 5Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M25 95V25H135V95" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M31 27H75A4 4 0 0 1 79 31V87A4 4 0 0 1 75 91H31A4 4 0 0 1 27 87V31A4 4 0 0 1 31 27ZM85 27H129A4 4 0 0 1 133 31V87A4 4 0 0 1 129 91H85A4 4 0 0 1 81 87V31A4 4 0 0 1 85 27Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+</svg>

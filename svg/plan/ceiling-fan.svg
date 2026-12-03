@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 140 140" stroke-linecap="round" stroke-linejoin="round">
+  <!-- ceiling-fan · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M6 70A64 64 0 1 0 134 70A64 64 0 1 0 6 70Z" stroke="#2B1D18" stroke-width="1" fill="none" stroke-dasharray="6 4"/>
+  <path d="M82.02 74.95L112.43 101.11C119.5 108.18 108.18 119.5 101.11 112.43L74.95 82.02ZM65.05 82.02L38.89 112.43C31.82 119.5 20.5 108.18 27.57 101.11L57.98 74.95ZM57.98 65.05L27.57 38.89C20.5 31.82 31.82 20.5 38.89 27.57L65.05 57.98ZM74.95 57.98L101.11 27.57C108.18 20.5 119.5 31.82 112.43 38.89L82.02 65.05Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M60 70A10 10 0 1 0 80 70A10 10 0 1 0 60 70Z" stroke="#2B1D18" stroke-width="2" fill="#2B1D18" fill-opacity="0.1"/>
+</svg>

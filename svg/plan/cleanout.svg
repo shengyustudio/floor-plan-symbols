@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="32" viewBox="0 0 30 32" stroke-linecap="round" stroke-linejoin="round">
+  <!-- cleanout · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M8 11A7 7 0 1 0 22 11A7 7 0 1 0 8 11Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M12 11H18M15 8V14" stroke="#2B1D18" stroke-width="1" fill="none"/>
+  <path d="M14.13 23.26C13.71 22.42 13.01 22 12.17 22C10.77 22 9.93 23.54 9.93 25.5C9.93 27.46 10.77 29 12.17 29C13.01 29 13.71 28.58 14.13 27.74M17.98 22C16.58 22 15.88 23.54 15.88 25.5C15.88 27.46 16.58 29 17.98 29C19.38 29 20.08 27.46 20.08 25.5C20.08 23.54 19.38 22 17.98 22Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+</svg>

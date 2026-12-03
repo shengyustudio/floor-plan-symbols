@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="210" viewBox="0 0 290 210" stroke-linecap="round" stroke-linejoin="round">
+  <!-- sectional-sofa · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M11 5H279A6 6 0 0 1 285 11V199A6 6 0 0 1 279 205H196A6 6 0 0 1 190 199V100H11A6 6 0 0 1 5 94V11A6 6 0 0 1 11 5Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M25 100V25H265V205" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M31 27H101A4 4 0 0 1 105 31V92A4 4 0 0 1 101 96H31A4 4 0 0 1 27 92V31A4 4 0 0 1 31 27ZM111 27H181A4 4 0 0 1 185 31V92A4 4 0 0 1 181 96H111A4 4 0 0 1 107 92V31A4 4 0 0 1 111 27ZM191 27H259A4 4 0 0 1 263 31V92A4 4 0 0 1 259 96H191A4 4 0 0 1 187 92V31A4 4 0 0 1 191 27ZM196 100H259A4 4 0 0 1 263 104V199A4 4 0 0 1 259 203H196A4 4 0 0 1 192 199V104A4 4 0 0 1 196 100Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="65" viewBox="0 0 70 65" stroke-linecap="round" stroke-linejoin="round">
+  <!-- cooktop · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 5H65V60H5Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M11 20A11 11 0 1 0 33 20A11 11 0 1 0 11 20ZM37 20A11 11 0 1 0 59 20A11 11 0 1 0 37 20ZM11 46A11 11 0 1 0 33 46A11 11 0 1 0 11 46ZM37 46A11 11 0 1 0 59 46A11 11 0 1 0 37 46Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M18 20A4 4 0 1 0 26 20A4 4 0 1 0 18 20ZM44 20A4 4 0 1 0 52 20A4 4 0 1 0 44 20ZM18 46A4 4 0 1 0 26 46A4 4 0 1 0 18 46ZM44 46A4 4 0 1 0 52 46A4 4 0 1 0 44 46Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+</svg>

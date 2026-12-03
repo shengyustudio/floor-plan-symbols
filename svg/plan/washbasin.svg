@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="65" height="55" viewBox="0 0 65 55" stroke-linecap="round" stroke-linejoin="round">
+  <!-- washbasin · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 5H60V25C60 41 48 50 32.5 50C17 50 5 41 5 25Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M12.5 28A20 14 0 1 0 52.5 28A20 14 0 1 0 12.5 28Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M30.5 28A2 2 0 1 0 34.5 28A2 2 0 1 0 30.5 28Z" stroke="#2B1D18" stroke-width="1" fill="#2B1D18" fill-opacity="1"/>
+  <path d="M32.5 7V14" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+</svg>

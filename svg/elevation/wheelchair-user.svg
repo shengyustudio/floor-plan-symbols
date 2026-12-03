@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="135" viewBox="0 0 110 135" stroke-linecap="round" stroke-linejoin="round">
+  <!-- wheelchair-user · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M48 15A10 10 0 1 0 68 15A10 10 0 1 0 48 15Z" stroke="#2B1D18" stroke-width="2" fill="#2B1D18" fill-opacity="0.1"/>
+  <path d="M52 27C46 40 44 55 46 72H70L84 74" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M46 72V90" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M55 35L72 52L84 50" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M70 74L82 100L92 102" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M36 30V88H82" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M17 102A28 28 0 1 0 73 102A28 28 0 1 0 17 102Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M42 102A3 3 0 1 0 48 102A3 3 0 1 0 42 102Z" stroke="#2B1D18" stroke-width="1" fill="#2B1D18" fill-opacity="1"/>
+  <path d="M80 120A8 8 0 1 0 96 120A8 8 0 1 0 80 120Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M82 88V112" stroke="#2B1D18" stroke-width="1.5" fill="none"/>
+  <path d="M2 130H108" stroke="#2B1D18" stroke-width="2" fill="none"/>
+</svg>

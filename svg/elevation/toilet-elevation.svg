@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="93" viewBox="0 0 82 93" stroke-linecap="round" stroke-linejoin="round">
+  <!-- toilet-elevation · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M30 88H54C55 74 64 68 69 60Q72 54 71 49.5H22V55C28 58 31 72 30 88Z" stroke="#2B1D18" stroke-width="2.5" fill="#2B1D18" fill-opacity="0.06"/>
+  <path d="M24 49.5H71Q73.5 49.5 73.5 47.5Q73.5 46 71 46H24Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M24 46H70Q72.5 46 72.5 44.5Q72 43 69.5 43H24Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M24 43h3v1.5h-3Z" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+  <path d="M6 49.5H22V11H6Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M5 11H23V8H5Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M12 8V6.5H16V8" stroke="#2B1D18" stroke-width="1.5" fill="none"/>
+  <path d="M2 88H76" stroke="#2B1D18" stroke-width="2" fill="none"/>
+</svg>

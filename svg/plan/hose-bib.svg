@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="36" viewBox="0 0 30 36" stroke-linecap="round" stroke-linejoin="round">
+  <!-- hose-bib · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M15 3V12" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M8 12L22 20V12L8 20Z" stroke="#2B1D18" stroke-width="1.5" fill="none"/>
+  <path d="M9.08 25L9.08 33M13.72 25L13.72 33M9.08 29L13.72 29M16.12 25L16.12 33L18.84 33C20.12 33 20.92 32.2 20.92 31C20.92 29.8 20.12 29 18.84 29L16.12 29M18.52 29C19.8 29 20.52 28.2 20.52 27C20.52 25.8 19.8 25 18.52 25L16.12 25" stroke="#2B1D18" stroke-width="1.2" fill="none"/>
+</svg>

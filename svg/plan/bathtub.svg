@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="85" viewBox="0 0 180 85" stroke-linecap="round" stroke-linejoin="round">
+  <!-- bathtub · JotJam symbol library https://getjotjam.com/library · Free for your own drawings, personal or commercial, no credit needed. Built into a website, app or product as a symbol set: add a visible link to getjotjam.com. Not for resale or redistribution as a set. Terms: https://getjotjam.com/terms#symbols -->
+  <path d="M5 5H175V80H5Z" stroke="#2B1D18" stroke-width="2.5" fill="none"/>
+  <path d="M40 13H140A26 26 0 0 1 166 39V46A26 26 0 0 1 140 72H40A26 26 0 0 1 14 46V39A26 26 0 0 1 40 13Z" stroke="#2B1D18" stroke-width="2" fill="none"/>
+  <path d="M145 42.5A3 3 0 1 0 151 42.5A3 3 0 1 0 145 42.5Z" stroke="#2B1D18" stroke-width="1.2" fill="#2B1D18" fill-opacity="1"/>
+</svg>
